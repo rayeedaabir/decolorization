@@ -1,0 +1,2 @@
+runtime,note
+not applicable,the frozen method selects with Lu's energy: there is no neural network to convert (ONNX / FP16 / INT8); its selection time is in S7 and the timing tables

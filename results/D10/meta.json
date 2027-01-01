@@ -1,0 +1,62 @@
+{
+ "study": "D10",
+ "title": "BT.709 prototype and prototype distinctness",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "K = 16 with BT.709 as P0 (reference)",
+ "arms": {
+  "K = 16 with BT.709 as P0 (reference)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77915,
+   "prototypes_used": 16,
+   "arm_seconds": 70.5
+  },
+  "K = 16 without forced BT.709": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_dd7c9465bc.npz",
+   "min_L1": 0.287791455848628,
+   "median_L1": 1.1906362251453437,
+   "max_L1": 1.812533706527901,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.3,
+   "device": "cuda",
+   "selector_cpu_ms": 0.7814,
+   "prototypes_used": 15,
+   "arm_seconds": 68.8
+  },
+  "K = 15: prototype nearest BT.709 removed": {
+   "K": 15,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d6d621621.npz",
+   "min_L1": 0.27365231931006273,
+   "median_L1": 1.1558815028310272,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 154959,
+   "train_s": 21.6,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77905,
+   "prototypes_used": 14,
+   "arm_seconds": 64.4
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-13 17:48"
+}

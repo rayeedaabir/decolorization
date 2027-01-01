@@ -1,0 +1,161 @@
+{
+ "study": "A3",
+ "title": "Checks on A2's best arm before the freeze: codebook size, energy on the shown (clipped) grey, clipping cap (post-hoc)",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "RGB + C, affine, K = 64, Lu's energy (A2's best) (reference)",
+ "arms": {
+  "RGB + C, affine, K = 64, Lu's energy (A2's best) (reference)": {
+   "K": 64,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k64_s0_44b8cb6bc1.npz",
+   "min_L1": 0.16620657534246555,
+   "median_L1": 2.224255358063237,
+   "max_L1": 5.922166666666666,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 3.1309,
+   "prototypes_used": 47,
+   "arm_seconds": 3.3
+  },
+  "K = 16": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_4cc57cc354.npz",
+   "min_L1": 0.18401461748633888,
+   "median_L1": 1.9057724674415542,
+   "max_L1": 4.297927507836991,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 1.1635,
+   "prototypes_used": 16,
+   "arm_seconds": 2.4
+  },
+  "K = 32": {
+   "K": 32,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k32_s0_37036999c3.npz",
+   "min_L1": 0.15452787671232882,
+   "median_L1": 2.0131527344648386,
+   "max_L1": 4.919560898550725,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 1.8933,
+   "prototypes_used": 30,
+   "arm_seconds": 73.2
+  },
+  "K = 48": {
+   "K": 48,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k48_s0_f750bf4453.npz",
+   "min_L1": 0.11453461538461546,
+   "median_L1": 2.2083056224926754,
+   "max_L1": 5.809067142857143,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 2.5797,
+   "prototypes_used": 40,
+   "arm_seconds": 102.4
+  },
+  "K = 96": {
+   "K": 96,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k96_s0_24769b2a84.npz",
+   "min_L1": 0.12369583333333338,
+   "median_L1": 2.1976957803030306,
+   "max_L1": 6.62691,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 4.3631,
+   "prototypes_used": 70,
+   "arm_seconds": 188.3
+  },
+  "Energy on the clipped grey (what is shown)": {
+   "K": 64,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k64_s0_44b8cb6bc1.npz",
+   "min_L1": 0.16620657534246555,
+   "median_L1": 2.224255358063237,
+   "max_L1": 5.922166666666666,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 6.3252,
+   "prototypes_used": 47,
+   "arm_seconds": 4.7
+  },
+  "Energy on the clipped grey, clipping cap 10 %": {
+   "K": 64,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k64_s0_44b8cb6bc1.npz",
+   "min_L1": 0.16620657534246555,
+   "median_L1": 2.224255358063237,
+   "max_L1": 5.922166666666666,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 6.7624,
+   "prototypes_used": 49,
+   "arm_seconds": 4.8
+  },
+  "Energy on the clipped grey, clipping cap 5 %": {
+   "K": 64,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k64_s0_44b8cb6bc1.npz",
+   "min_L1": 0.16620657534246555,
+   "median_L1": 2.224255358063237,
+   "max_L1": 5.922166666666666,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 6.7894,
+   "prototypes_used": 44,
+   "arm_seconds": 4.8
+  },
+  "Energy on the clipped grey, clipping cap 2 %": {
+   "K": 64,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k64_s0_44b8cb6bc1.npz",
+   "min_L1": 0.16620657534246555,
+   "median_L1": 2.224255358063237,
+   "max_L1": 5.922166666666666,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 6.8053,
+   "prototypes_used": 42,
+   "arm_seconds": 4.9
+  },
+  "RGB only (A2's twin)": {
+   "K": 64,
+   "codebook": "artifacts/codebooks/cb_rgb_kmeans_k64_s0_89c3ce274a.npz",
+   "min_L1": 0.14044333333333342,
+   "median_L1": 2.3650049637052497,
+   "max_L1": 6.92535,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 3.0762,
+   "prototypes_used": 60,
+   "arm_seconds": 1.7
+  },
+  "RGB only, energy on the clipped grey": {
+   "K": 64,
+   "codebook": "artifacts/codebooks/cb_rgb_kmeans_k64_s0_89c3ce274a.npz",
+   "min_L1": 0.14044333333333342,
+   "median_L1": 2.3650049637052497,
+   "max_L1": 6.92535,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 6.2175,
+   "prototypes_used": 57,
+   "arm_seconds": 3.1
+  },
+  "Reference point: Lu's 66 RGB grid + Lu's energy (brief)": {
+   "K": 66,
+   "codebook": "artifacts/codebooks/cb_rgbc_lu66_k66_s0_0c3faffb33.npz",
+   "min_L1": 0.19999999999999996,
+   "median_L1": 0.8,
+   "max_L1": 2.0,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 3.2262,
+   "prototypes_used": 59,
+   "arm_seconds": 3.5
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-14 05:07"
+}

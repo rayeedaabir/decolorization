@@ -1,0 +1,62 @@
+{
+ "study": "D18",
+ "title": "Inference rule",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "Hard arg-max (reference)",
+ "arms": {
+  "Hard arg-max (reference)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77915,
+   "prototypes_used": 16,
+   "arm_seconds": 70.5
+  },
+  "Top-2 softmax-weighted blend": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 20.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.78465,
+   "prototypes_used": 16,
+   "arm_seconds": 34.0
+  },
+  "Full softmax-weighted blend": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 20.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.7795,
+   "prototypes_used": 16,
+   "arm_seconds": 31.6
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-13 19:11"
+}

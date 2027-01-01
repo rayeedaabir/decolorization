@@ -1,0 +1,62 @@
+{
+ "study": "D5",
+ "title": "Weight constraint",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "Simplex (convex) (reference)",
+ "arms": {
+  "Simplex (convex) (reference)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77915,
+   "prototypes_used": 16,
+   "arm_seconds": 70.5
+  },
+  "Non-negative, no sum-to-one (+ rescale)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_0531ae4ac9.npz",
+   "min_L1": 0.017605289480204633,
+   "median_L1": 1.0831341879138807,
+   "max_L1": 1.736385353471168,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.3,
+   "device": "cuda",
+   "selector_cpu_ms": 0.7825500000000001,
+   "prototypes_used": 16,
+   "arm_seconds": 156.8
+  },
+  "Affine (negative weights allowed, sum-to-one, clipped)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_4cc57cc354.npz",
+   "min_L1": 0.18401461748633888,
+   "median_L1": 1.9057724674415542,
+   "max_L1": 4.297927507836991,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 20.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.78185,
+   "prototypes_used": 15,
+   "arm_seconds": 165.1
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-13 21:31"
+}

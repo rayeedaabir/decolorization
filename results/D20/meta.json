@@ -1,0 +1,28 @@
+{
+ "study": "D20",
+ "title": "Resolution of the chroma cue's statistics",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "Native resolution (reference: the deployed pipeline)",
+ "ref_study": "REF",
+ "n_images": 1265,
+ "n_rows": 6255,
+ "timing_images": [
+  "data\\DIV2K\\DIV2K_train_HR\\0001.png",
+  "data\\DIV2K\\DIV2K_train_HR\\0002.png",
+  "data\\DIV2K\\DIV2K_train_HR\\0003.png",
+  "data\\DIV2K\\DIV2K_train_HR\\0004.png",
+  "data\\DIV2K\\DIV2K_train_HR\\0005.png",
+  "data\\DIV2K\\DIV2K_train_HR\\0006.png",
+  "data\\DIV2K\\DIV2K_train_HR\\0007.png",
+  "data\\DIV2K\\DIV2K_train_HR\\0008.png"
+ ],
+ "timing_mp_mean": 2.96514,
+ "minutes": 7.6,
+ "written": "2026-12-14 02:18"
+}

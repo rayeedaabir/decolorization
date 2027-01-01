@@ -1,0 +1,134 @@
+study,arm,reference,best,candidate,mean_E,dE_vs_best,median_dE_vs_best,p_image_holm,r,p_seed_holm,params,selector_ms,cue_ms,K,eligible
+D1,RGB,False,True,True,0.874387,0,0,nan,nan,nan,155024,0.7781,0.97385,16,True
+D1,RGB + C (reference),True,False,True,0.869167,-0.00592021,-0.003114,1.14993e-53,-0.50246,0.00210142,155024,0.77915,4.50495,16,False
+D1,RGB + MSR,False,False,True,0.871919,-0.00227286,-0.001784,1.68517e-24,-0.331859,0.00680967,155024,0.7795,16.2181,16,False
+D1,RGB + C + (1-C),False,False,True,0.860853,-0.0137536,-0.008819,1.52859e-111,-0.731319,0.000309368,155024,0.7785,4.60015,16,False
+D1,RGB + MSR + C,False,False,True,0.865727,-0.00841965,-0.005802,4.71959e-74,-0.593571,0.000688883,155024,0.77695,20.034,16,False
+D1,RGB + MSR + C + (1-C),False,False,True,0.855557,-0.0195522,-0.011206,1.87692e-119,-0.75743,0.000181549,155024,0.77885,20.0969,16,False
+D2,"Leading eigenvector of (a*, b*) (reference)",True,False,True,0.869167,-0.0020187,-0.0004825,9.25565e-07,-0.167125,0.00733015,155024,0.77915,5.05415,16,False
+D2,Fixed a*,False,False,True,0.869445,-0.00115763,-0.000225,0.000483547,-0.119769,0.141712,155024,0.77625,4.3748,16,False
+D2,Fixed b*,False,False,True,0.867194,-0.00303821,-0.0005155,5.71506e-09,-0.197942,0.0210288,155024,0.77885,4.3613,16,False
+D2,Chroma magnitude sqrt(a*^2 + b*^2),False,False,True,0.870457,-0.000258984,-0.0001025,0.0144717,-0.0802343,0.739084,155024,0.7767,4.47145,16,False
+D2,RGB-PCA 2nd component,False,True,True,0.870745,0,0,nan,nan,nan,155024,0.77525,3.25135,16,True
+D2,YCbCr Cb / Cr (two cues),False,False,True,0.862719,-0.00785101,-0.005267,5.59584e-84,-0.643432,0.000423311,155024,0.7835,2.12625,16,False
+D3,CIELAB (reference),True,False,True,0.869167,-0.000884914,-0.0001945,0.0170743,-0.090761,0.374868,155024,0.77915,5.0252,16,False
+D3,Oklab,False,False,True,0.868851,-0.000925817,0,0.927261,-0.00298816,0.374868,155024,0.7784,7.188,16,True
+D3,CIELUV,False,True,True,0.869723,0,0,nan,nan,nan,155024,0.7749,5.7536,16,True
+D3,"YCbCr (linear, cheap)",False,False,True,0.86817,-0.000819646,-8.5e-05,0.0459553,-0.0746665,0.23777,155024,0.77785,1.63785,16,False
+D4,Per-image min-max (reference),True,False,True,0.869167,-0.00361888,-1.4e-05,0.0754461,-0.0586383,0.184714,155024,0.77915,4.86315,16,True
+D4,Percentile clip (1-99 %) + rescale,False,True,True,0.872492,0,0,nan,nan,nan,155024,0.772,4.8937,16,True
+D4,Fixed global range (no per-image stretch),False,False,True,0.870955,-0.00126642,0.000583,0.0140462,0.0883436,0.184714,155024,0.7711,4.48795,16,True
+D5,Simplex (convex) (reference),True,False,True,0.869167,-0.0221112,-0.0129415,1.42448e-87,-0.645942,9.68603e-05,155024,0.77915,,16,False
+D5,"Non-negative, no sum-to-one (+ rescale)",False,False,True,0.847946,-0.0433112,-0.016421,2.88054e-126,-0.777105,1.78271e-05,155024,0.78255,,16,False
+D5,"Affine (negative weights allowed, sum-to-one, clipped)",False,True,True,0.890541,0,0,nan,nan,nan,155024,0.78185,,16,True
+D7,"tau 5..40, 2500 pairs (reference)",True,False,True,0.869167,-0.00100267,0,0.959856,-0.00221504,1,155024,0.77915,,16,True
+D7,"tau 5..40, 10 000 pairs",False,True,True,0.869611,0,0,nan,nan,nan,155024,0.77715,,16,True
+D7,"tau 1..40, 2500 pairs",False,False,True,0.868332,-0.00132754,0,0.643199,-0.0545971,0.838896,155024,0.7769,,16,True
+D7,Full metric,False,False,True,0.869217,-0.000454709,0,0.859645,-0.0359932,1,155024,0.7761,,16,True
+D8,K = 4,False,False,True,0.861611,-0.00929901,-0.00545,1.59435e-78,-0.614462,0.00334493,154244,0.7768,,4,False
+D8,K = 8,False,False,True,0.866573,-0.00461785,-0.002295,5.47362e-45,-0.462162,0.31006,154504,0.7794,,8,False
+D8,K = 12,False,False,True,0.866814,-0.00309768,-0.002268,4.47525e-40,-0.434673,0.440497,154764,0.77505,,12,False
+D8,K = 16 (reference),True,False,True,0.869167,-0.00210128,-0.001453,6.03394e-25,-0.339162,1,155024,0.77915,,16,False
+D8,K = 24,False,False,True,0.870144,-0.000687279,-0.000916667,4.80245e-15,-0.257135,1,155544,0.7786,,24,False
+D8,K = 32,False,False,True,0.869478,-0.00182696,-0.00055375,4.58774e-08,-0.177864,1,156064,0.77885,,32,False
+D8,K = 64,False,True,True,0.870638,0,0,nan,nan,nan,158144,0.7787,,64,True
+D9,k-means + BT.709 (reference),True,False,True,0.869167,-0.00643985,-0.003554,4.64173e-63,-0.547173,0.00605114,155024,0.77915,,16,False
+D9,k-medoids + BT.709,False,False,True,0.871447,-0.00344724,-0.002121,6.62357e-37,-0.413702,0.0126838,155024,0.7761,,16,False
+D9,GMM means + BT.709,False,False,True,0.868397,-0.00635997,-0.00265067,5.64044e-50,-0.484858,0.0126838,155024,0.78145,,16,False
+D9,E-weighted greedy coverage,False,False,True,0.874025,-0.000810376,-0.000934,3.56257e-12,-0.225796,0.335352,155024,0.77675,,16,False
+D9,"Uniform simplex grid, 16 points",False,False,True,0.865184,-0.00999754,-0.00386533,2.97326e-56,-0.527801,9.15628e-05,155024,0.77555,,16,False
+D9,Lu et al. 66-point RGB grid,False,True,True,0.874706,0,0,nan,nan,nan,158274,0.77705,,66,True
+D10,K = 16 with BT.709 as P0 (reference),True,False,True,0.869167,-0.00116249,0,1,0.000987951,0.935918,155024,0.77915,,16,True
+D10,K = 16 without forced BT.709,False,True,True,0.869483,0,0,nan,nan,nan,155024,0.7814,,16,True
+D10,K = 15: prototype nearest BT.709 removed,False,False,True,0.867974,-0.00151752,0,1,-0.0103717,0.935918,154959,0.77905,,15,True
+D11,"Soft, T = 0.005",False,False,True,0.867235,-0.00110944,0,0.150057,-0.076111,0.366855,155024,0.7802,,16,True
+D11,"Soft, T = 0.01",False,False,True,0.868306,-0.000247307,0,0.729196,0.0154265,0.472747,155024,0.7795,,16,True
+D11,"Soft, T = 0.02 (reference)",True,True,True,0.869167,0,0,nan,nan,nan,155024,0.77915,,16,True
+D11,"Soft, T = 0.05",False,False,True,0.867937,-0.000227323,0,0.000595091,-0.160075,0.472747,155024,0.7816,,16,False
+D11,"Soft, T = 0.1",False,False,True,0.867776,9.62485e-05,0,7.78799e-05,-0.17123,0.472747,155024,0.7788,,16,False
+D11,Hard (one-hot arg-max),False,False,True,0.86528,-0.00324029,0,2.9968e-06,-0.202951,0.109981,155024,0.78925,,16,False
+D12,KL to soft targets (reference),True,True,True,0.869167,0,0,nan,nan,nan,155024,0.77915,,16,True
+D12,Cross-entropy to hard targets,False,False,True,0.86528,-0.00324029,0,5.99359e-07,-0.202951,0.0219961,155024,0.78115,,16,False
+D12,Expected-E (maximise sum softmax * E),False,False,True,0.843796,-0.0251447,-0.0064575,5.54274e-88,-0.693972,1.00327e-05,155024,0.7845,,16,False
+D13,BT.709 (fixed),False,False,False,0.839753,-0.0289574,-0.0103777,1.41173e-88,-0.671475,2.33159e-05,,,,16,
+D13,Best single global weighting,False,False,True,0.844794,-0.0241531,-0.0078425,1.55264e-91,-0.679699,8.32164e-05,,,,16,False
+D13,"Regression, unconstrained",False,False,True,0.848318,-0.0203589,-0.005864,2.4353e-55,-0.510056,0.0126668,154244,0.78105,,16,False
+D13,"Regression, simplex-projected",False,False,True,0.847761,-0.0208412,-0.005698,2.78624e-76,-0.601892,0.0126668,154244,0.7799,,16,False
+D13,"Regression, softmax-parameterised",False,False,True,0.856737,-0.0117429,-0.001233,2.52607e-29,-0.364918,0.0126668,154244,0.7766,,16,False
+D13,Exhaustive scoring of all K (quick metric),False,False,False,0.879797,0.0113923,0.0012695,6.69391e-114,0.916976,5.042e-05,,,,16,
+D13,Selection (reference),True,True,True,0.869167,0,0,nan,nan,nan,155024,0.77915,,16,True
+D14,ViT (reference),True,True,True,0.869167,0,0,nan,nan,nan,155024,0.77915,,16,True
+D14,Small CNN,False,False,True,0.861226,-0.00711641,0,2.68631e-07,-0.210798,0.00915303,166032,5.2371,,16,False
+D14,MobileNetV3-Small (pretrained),False,False,True,0.865273,-0.00307555,0,8.98096e-06,-0.182719,0.0452715,1534256,2.50175,,16,False
+D14,ShuffleNetV2 x0.5 (pretrained),False,False,True,0.86321,-0.00466222,0,1.31212e-08,-0.229977,0.0309533,358192,3.6043,,16,False
+D14,ResNet-18 (pretrained; large reference),False,False,True,0.86329,-0.00481525,0,3.37278e-12,-0.279933,0.138169,11184720,12.9452,,16,False
+D14,MLP on colour histograms,False,False,True,0.864151,-0.00396059,0,0.974871,-0.00126828,0.101236,167824,0.13895,,16,True
+D14,Linear (softmax regression) on colour histograms,False,False,True,0.857253,-0.011698,0,8.12689e-18,-0.346706,0.000995896,8304,0.11675,,16,False
+D14,kNN on colour histograms,False,False,True,0.864344,-0.00412365,0,0.000116457,-0.159295,0.0082975,0,0.98225,,16,False
+D14,Gradient-boosted trees,False,False,True,0.866131,-0.00200572,0,0.387013,-0.0522889,0.0646615,0,5.8517,,16,True
+D14,No learning: Lu et al.'s energy picks the prototype (code form),False,False,True,0.863724,-0.00551004,-0.001353,2.45692e-26,-0.376321,0.000353856,,1.1853,,16,False
+D15,"depth 3, width 64, heads 4, patch 16 (reference)",True,False,True,0.869167,-0.00121609,0,0.194204,-0.0760514,1,155024,0.77915,,16,True
+D15,depth 2,False,False,True,0.864943,-0.00485567,0,4.54849e-13,-0.301325,0.0138747,121552,0.57945,,16,False
+D15,depth 4,False,False,True,0.867723,-0.00269862,0,0.17842,-0.082378,0.86572,188496,0.98215,,16,True
+D15,width 32,False,False,True,0.868623,-0.000812763,0,7.57231e-05,-0.177802,0.833334,52944,0.67955,,16,False
+D15,width 96,False,False,True,0.869065,-0.000843963,0,0.905021,0.00511177,1,306256,0.9655,,16,True
+D15,heads 2,False,False,True,0.865415,-0.00408822,0,2.14426e-05,-0.187983,0.0988838,155024,0.683,,16,False
+D15,heads 8,False,False,True,0.868875,-0.00104837,0,0.329254,-0.0585354,1,155024,1.01035,,16,True
+D15,patch 8,False,True,True,0.869701,0,0,nan,nan,nan,130448,2.3528,,16,True
+D15,patch 32,False,False,True,0.865601,-0.00407541,0,9.88035e-16,-0.326297,0.115296,299408,0.87565,,16,False
+D16,64 px,False,False,True,0.865286,-0.00557518,0,4.23901e-22,-0.391501,0.0130376,151952,0.4882,,16,False
+D16,96 px,False,False,True,0.866599,-0.00353538,0,1.43548e-11,-0.291331,0.0248143,153232,0.6052,,16,False
+D16,128 px (reference),True,False,True,0.869167,-0.00216641,0,4.63992e-06,-0.205777,0.0405108,155024,0.77915,,16,False
+D16,160 px,False,False,True,0.86972,-0.00142656,0,0.0188081,-0.107865,0.289757,157328,1.02995,,16,False
+D16,224 px,False,True,True,0.870786,0,0,nan,nan,nan,163472,1.836,,16,True
+D17,"lr 3e-4, 60 epochs, batch 16, no aug (reference)",True,False,True,0.869167,-0.00150698,0,1,-0.0104296,0.398796,155024,0.77915,,16,True
+D17,lr 1e-4,False,False,True,0.868073,-0.00194943,0,0.0135124,-0.124363,0.165951,155024,0.7844,,16,False
+D17,lr 1e-3,False,False,True,0.869292,-0.00067449,0,1,0.0232756,0.447523,155024,0.78245,,16,True
+D17,30 epochs,False,False,True,0.866264,-0.0034822,0,0.000267721,-0.171856,0.374488,155024,0.78245,,16,False
+D17,120 epochs,False,True,True,0.870356,0,0,nan,nan,nan,155024,0.7843,,16,True
+D17,batch 8,False,False,True,0.868721,-0.00155665,0,1,0.00920273,0.144022,155024,0.7824,,16,True
+D17,batch 32,False,False,True,0.867105,-0.00287298,0,1,-0.0406613,0.273873,155024,0.774,,16,True
+D17,flip augmentation,False,False,True,0.869163,-0.000914816,0,0.394054,0.0752972,0.398796,155024,0.7772,,16,True
+D18,Hard arg-max (reference),True,True,True,0.869167,0,0,nan,nan,nan,155024,0.77915,,16,True
+D18,Top-2 softmax-weighted blend,False,False,True,0.864699,-0.00419609,-0.000476,1.80574e-14,-0.248858,0.0108755,155024,0.78465,,16,False
+D18,Full softmax-weighted blend,False,False,True,0.857653,-0.0113372,-0.005009,7.18768e-88,-0.646396,0.00156815,155024,0.7795,,16,False
+D21q,float64 (reference),True,True,True,0.869167,0,0,nan,nan,nan,155024,0.77915,,16,True
+D21q,float32,False,False,True,0.869067,-0.000142234,0,0.952479,0.00870456,0.361118,155024,0.77455,,16,True
+D23,"Our codebook (K = 16, RGB + C) + learned ViT (reference)",True,False,True,0.869167,-0.0114734,-0.00529467,1.93954e-110,-0.725782,4.74226e-05,155024,0.77915,,16,False
+D23,Our codebook + Lu's energy (code form),False,False,True,0.863724,-0.0169834,-0.00933833,4.99939e-160,-0.876868,7.97399e-06,,1.1853,,16,False
+D23,Our codebook + Lu's energy (brief's text),False,False,True,0.875274,-0.00464079,-0.003972,1.67221e-119,-0.756382,0.000184547,,1.3029,,16,False
+D23,Lu's 66-point RGB grid + learned ViT,False,False,True,0.874706,-0.00503352,-0.000236,2.96573e-27,-0.394564,0.000674615,158274,0.77705,,66,False
+D23,Lu's 66-point RGB grid + Lu's energy (code form) = Lu RT,False,False,True,0.866371,-0.0142767,-0.006083,1.09805e-110,-0.755804,8.03564e-05,,3.5638,,66,False
+D23,Lu's 66-point RGB grid + Lu's energy (brief's text),False,True,True,0.880266,0,0,nan,nan,nan,,3.2262,,66,True
+A2,"RGB + C, convex, learned ViT (reference)",True,False,True,0.869167,-0.0323833,-0.0168923,7.58058e-144,-0.833243,6.25255e-05,155024,0.77915,,16,False
+A2,"RGB, convex, learned ViT",False,False,True,0.874387,-0.026463,-0.013755,7.21815e-135,-0.806922,0.000259451,155024,0.7781,,16,False
+A2,"RGB + C, affine, learned ViT",False,False,True,0.890541,-0.010272,-0.0030385,2.41545e-46,-0.470984,0.0011427,155024,0.78185,,16,False
+A2,"RGB, affine, learned ViT",False,False,True,0.892198,-0.00848035,-0.005769,8.4766e-59,-0.530588,0.000185198,155024,0.7818,,16,False
+A2,"RGB + C, convex, Lu's energy (brief)",False,False,True,0.875274,-0.0255507,-0.014247,1.73458e-131,-0.797151,4.85558e-05,,1.3029,,16,False
+A2,"RGB, convex, Lu's energy (brief)",False,False,True,0.878983,-0.0221632,-0.0108827,6.06561e-112,-0.735033,0.000185198,,1.132,,16,False
+A2,"RGB + C, affine, Lu's energy (brief)",False,False,True,0.896738,-0.00431252,-0.0014285,5.3801e-26,-0.348825,0.00260841,,1.1635,,16,False
+A2,"RGB, affine, Lu's energy (brief)",False,False,True,0.895896,-0.00505012,-0.003631,1.31884e-43,-0.456742,0.000235179,,1.1473,,16,False
+A2,"RGB + C, affine rescaled instead of clipped, learned ViT",False,False,True,0.847084,-0.0537642,-0.0229235,1.63169e-176,-0.92355,7.37247e-06,155024,0.78155,,16,False
+A2,"RGB + C, affine, MLP on colour histograms",False,False,True,0.889188,-0.0111994,-0.002791,4.36412e-42,-0.447433,0.0011427,167824,0.1391,,16,False
+A2,"RGB, affine, MLP on colour histograms",False,False,True,0.888852,-0.0115464,-0.005449,9.88747e-58,-0.5251,0.000328282,167824,0.1383,,16,False
+A2,"RGB, affine, K = 64, 224-px thumbnail, learned ViT",False,False,True,0.896067,-0.00472849,-0.00345967,5.03054e-26,-0.347486,0.0011427,166592,1.8394,,64,False
+A2,"RGB + C, affine, K = 64, 224-px thumbnail, learned ViT",False,False,True,0.896012,-0.00508314,-0.000206,1.37322e-10,-0.225841,0.020117,166592,1.841,,64,False
+A2,"RGB, affine, K = 64, Lu's energy (brief)",False,False,True,0.898614,-0.0025006,-0.0018495,3.17225e-16,-0.269993,0.00717935,,3.0762,,64,False
+A2,"RGB + C, affine, K = 64, Lu's energy (brief)",False,True,True,0.901206,0,0,nan,nan,nan,,3.1309,,64,True
+A2,"RGB + C, convex, ViT top 3 + Lu's energy (brief) picks",False,False,True,0.874128,-0.0269363,-0.0145647,7.00054e-132,-0.798121,0.000185198,155024,1.4668,,16,False
+A2,"RGB, affine, ViT top 3 + Lu's energy (brief) picks",False,False,True,0.895729,-0.00502267,-0.003901,7.78214e-43,-0.451615,0.000185198,155024,1.4465,,16,False
+A2,"RGB + C, affine, ViT top 3 + Lu's energy (brief) picks",False,False,True,0.895612,-0.00534281,-0.001626,1.29114e-26,-0.35392,0.00425958,155024,1.4718,,16,False
+A2,Reference point: Lu's 66 RGB grid + Lu's energy (brief) (D23's best),False,False,False,0.880266,-0.0209099,-0.010004,1.61232e-104,-0.708541,0.000185198,,3.2262,,66,
+A2,"Cost reference: RGB + C, affine, exhaustive quick-metric scoring",False,False,False,0.902544,0.00152476,0.000771,1.63405e-08,0.184242,0.044275,,,,16,
+A3,"RGB + C, affine, K = 64, Lu's energy (A2's best) (reference)",True,False,True,0.901206,-0.00146888,-0.00023,2.34639e-05,-0.142932,0.000206119,,3.1309,,64,False
+A3,K = 16,False,False,True,0.896738,-0.0057814,-0.00194967,4.74299e-43,-0.453405,0.000987229,,1.1635,,16,False
+A3,K = 32,False,False,True,0.899051,-0.0034412,-0.0008895,6.51269e-18,-0.286842,0.00270448,,1.8933,,32,False
+A3,K = 48,False,False,True,0.900174,-0.00221621,-0.000639,2.66265e-13,-0.244426,0.00259301,,2.5797,,48,False
+A3,K = 96,False,True,True,0.902397,0,0,nan,nan,nan,,4.3631,,96,True
+A3,Energy on the clipped grey (what is shown),False,False,True,0.902286,-0.000327888,2.6e-05,0.724943,-0.0114619,0.611252,,6.3252,,64,True
+A3,"Energy on the clipped grey, clipping cap 10 %",False,False,True,0.900819,-0.00171692,-0.0002335,1.44866e-05,-0.148996,0.00259301,,6.7624,,64,False
+A3,"Energy on the clipped grey, clipping cap 5 %",False,False,True,0.898882,-0.00377058,-0.001089,9.19616e-21,-0.31053,0.000313913,,6.7894,,64,False
+A3,"Energy on the clipped grey, clipping cap 2 %",False,False,True,0.895497,-0.00719447,-0.002092,1.74282e-53,-0.506355,4.08288e-05,,6.8053,,64,False
+A3,RGB only (A2's twin),False,False,True,0.898614,-0.00396948,-0.002346,8.1813e-27,-0.354579,0.00259301,,3.0762,,64,False
+A3,"RGB only, energy on the clipped grey",False,False,True,0.899646,-0.00287449,-0.00206433,1.46453e-21,-0.316438,0.00122492,,6.2175,,64,False
+A3,Reference point: Lu's 66 RGB grid + Lu's energy (brief),False,False,False,0.880266,-0.0223788,-0.010445,4.49734e-117,-0.749983,8.64289e-05,,3.2262,,66,

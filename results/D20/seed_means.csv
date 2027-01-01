@@ -1,0 +1,16 @@
+arm,seed,E,CCPR,CCFR,CCPR_iso,E_bt709
+Native resolution (reference: the deployed pipeline),0,0.870466,0.799194,0.981005,0.14243,0.846803
+Native resolution (reference: the deployed pipeline),1,0.875699,0.809427,0.978754,0.157703,0.852435
+Native resolution (reference: the deployed pipeline),2,0.86782,0.79867,0.980223,0.147232,0.842084
+Native resolution (reference: the deployed pipeline),3,0.868491,0.798089,0.979575,0.148246,0.847272
+Native resolution (reference: the deployed pipeline),4,0.871871,0.806281,0.9784,0.154825,0.846923
+Statistics from a 256x256 copy,0,0.872577,0.802011,0.979987,0.145717,0.846803
+Statistics from a 256x256 copy,1,0.876659,0.810832,0.977867,0.159275,0.852435
+Statistics from a 256x256 copy,2,0.868598,0.799634,0.979612,0.148756,0.842084
+Statistics from a 256x256 copy,3,0.869931,0.800042,0.97906,0.150457,0.847272
+Statistics from a 256x256 copy,4,0.87324,0.808108,0.977684,0.157057,0.846923
+Statistics from the 128x128 thumbnail,0,0.873131,0.80376,0.978245,0.147893,0.846803
+Statistics from the 128x128 thumbnail,1,0.876777,0.811865,0.976894,0.160353,0.852435
+Statistics from the 128x128 thumbnail,2,0.86893,0.800564,0.978697,0.149064,0.842084
+Statistics from the 128x128 thumbnail,3,0.870456,0.801132,0.978396,0.151364,0.847272
+Statistics from the 128x128 thumbnail,4,0.873589,0.809223,0.977025,0.158425,0.846923

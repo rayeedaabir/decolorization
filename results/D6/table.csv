@@ -1,0 +1,6 @@
+oracle,n_images,mean_E,sd_E,s_per_image,agree_pct,mean_shortfall_vs_grid,p_holm_vs_grid,r_vs_grid
+Dirichlet 150 + 50 hill-climb (used for the targets),1670,0.882911,0.0811137,0.194626,41.4371,0.00490844,8.29879e-247,-0.948499
+Dirichlet 500,1670,0.879946,0.0829594,0.367486,26.5868,0.00787304,4.08767e-266,-0.985731
+Dirichlet 2000,1670,0.883034,0.0810954,1.45578,40.3593,0.00478486,1.61698e-263,-0.980646
+Dirichlet 2000 + 50 hill-climb,1670,0.885034,0.0796849,1.53774,58.8623,0.00278511,1.31355e-231,-0.918002
+"Dense simplex grid, step 0.05 (reference truth)",1670,0.887819,0.077451,2.79226,100,0,,

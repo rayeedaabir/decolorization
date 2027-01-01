@@ -1,0 +1,65 @@
+{
+ "study": "D4",
+ "title": "Cue normalisation",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "Per-image min-max (reference)",
+ "arms": {
+  "Per-image min-max (reference)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77915,
+   "prototypes_used": 16,
+   "arm_seconds": 70.5,
+   "cue_ms": 4.86315
+  },
+  "Percentile clip (1-99 %) + rescale": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgb_ch_p99_kmeans_k16_s0_5914c7707e.npz",
+   "min_L1": 0.058074063188935376,
+   "median_L1": 1.1373267297900571,
+   "max_L1": 1.8107897873543755,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.4,
+   "device": "cuda",
+   "selector_cpu_ms": 0.772,
+   "prototypes_used": 16,
+   "arm_seconds": 146.3,
+   "cue_ms": 4.8937
+  },
+  "Fixed global range (no per-image stretch)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgb_ch_fix_kmeans_k16_s0_f2cb5f88cf.npz",
+   "min_L1": 0.051128085790142955,
+   "median_L1": 0.9913995575160878,
+   "max_L1": 1.8171662652354306,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 20.7,
+   "device": "cuda",
+   "selector_cpu_ms": 0.7711,
+   "prototypes_used": 16,
+   "arm_seconds": 150.6,
+   "cue_ms": 4.48795
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-13 21:17"
+}

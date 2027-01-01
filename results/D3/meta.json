@@ -1,0 +1,81 @@
+{
+ "study": "D3",
+ "title": "Colour space for the chroma cue",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "CIELAB (reference)",
+ "arms": {
+  "CIELAB (reference)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77915,
+   "prototypes_used": 16,
+   "arm_seconds": 70.5,
+   "cue_ms": 5.0252
+  },
+  "Oklab": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgb_ch_oklab_kmeans_k16_s0_29dcda9d55.npz",
+   "min_L1": 0.039900015035591506,
+   "median_L1": 1.165171227450097,
+   "max_L1": 1.7990960967368639,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.0,
+   "device": "cuda",
+   "selector_cpu_ms": 0.7784,
+   "prototypes_used": 16,
+   "arm_seconds": 144.7,
+   "cue_ms": 7.188000000000001
+  },
+  "CIELUV": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgb_ch_luv_kmeans_k16_s0_b6faf18bb1.npz",
+   "min_L1": 0.05611363649760376,
+   "median_L1": 1.1135127950595458,
+   "max_L1": 1.773714720745071,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.0,
+   "device": "cuda",
+   "selector_cpu_ms": 0.7749,
+   "prototypes_used": 15,
+   "arm_seconds": 145.8,
+   "cue_ms": 5.7536000000000005
+  },
+  "YCbCr (linear, cheap)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgb_ch_ycc_kmeans_k16_s0_a78a7bd8ee.npz",
+   "min_L1": 0.040561625298978964,
+   "median_L1": 1.0744824688725454,
+   "max_L1": 1.771724866763621,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 20.8,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77785,
+   "prototypes_used": 15,
+   "arm_seconds": 144.3,
+   "cue_ms": 1.63785
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-13 21:03"
+}

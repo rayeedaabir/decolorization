@@ -1,0 +1,4 @@
+arm,E,E_sd_seeds,CCPR,CCFR,CCPR_iso,E_bt709,gain_vs_bt709_pct,axis_flipped_pct,chroma_out_of_range_pct,chroma_ms_native,n_images
+Native resolution (reference: the deployed pipeline),0.870869,0.00314033,0.802332,0.979591,0.150087,0.846146,2.92181,0,0,203.146,1265
+Statistics from a 256x256 copy,0.872201,0.00313157,0.804125,0.978842,0.152252,0.846146,3.07921,0,0.228509,203.947,1265
+Statistics from the 128x128 thumbnail,0.872577,0.00303201,0.805309,0.977851,0.15342,0.846146,3.12362,0.316206,2.30902,199.005,1265

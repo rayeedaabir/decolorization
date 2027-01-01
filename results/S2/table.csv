@@ -1,0 +1,2 @@
+seeds_used,n_heldout_rows,L_median,L_p95,mean_min_L1_to_prototype,bound_median_L,bound_p95_L,observed_oracle_minus_ceiling
+"[0, 1, 2, 3, 4]",2085,0.378084,0.809819,0.147621,0.0558131,0.119546,0.00385261

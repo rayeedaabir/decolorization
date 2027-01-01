@@ -1,0 +1,92 @@
+{
+ "study": "D16",
+ "title": "Thumbnail resolution",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "128 px (reference)",
+ "arms": {
+  "64 px": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 151952,
+   "train_s": 21.3,
+   "device": "cuda",
+   "selector_cpu_ms": 0.48819999999999997,
+   "prototypes_used": 16,
+   "arm_seconds": 24.6
+  },
+  "96 px": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 153232,
+   "train_s": 20.4,
+   "device": "cuda",
+   "selector_cpu_ms": 0.6052,
+   "prototypes_used": 16,
+   "arm_seconds": 21.8
+  },
+  "128 px (reference)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77915,
+   "prototypes_used": 16,
+   "arm_seconds": 70.5
+  },
+  "160 px": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 157328,
+   "train_s": 21.3,
+   "device": "cuda",
+   "selector_cpu_ms": 1.02995,
+   "prototypes_used": 16,
+   "arm_seconds": 24.8
+  },
+  "224 px": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 163472,
+   "train_s": 22.7,
+   "device": "cuda",
+   "selector_cpu_ms": 1.836,
+   "prototypes_used": 16,
+   "arm_seconds": 28.8
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-13 18:51"
+}

@@ -1,0 +1,95 @@
+{
+ "study": "D23",
+ "title": "Candidate set x selection rule (vs Lu et al.'s real-time method)",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "reference": "Our codebook (K = 16, RGB + C) + learned ViT (reference)",
+ "arms": {
+  "Our codebook (K = 16, RGB + C) + learned ViT (reference)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 155024,
+   "train_s": 21.9,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77915,
+   "prototypes_used": 16,
+   "arm_seconds": 70.5
+  },
+  "Our codebook + Lu's energy (code form)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 1.1853,
+   "prototypes_used": 15,
+   "arm_seconds": 2.6
+  },
+  "Our codebook + Lu's energy (brief's text)": {
+   "K": 16,
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k16_s0_1d76c04328.npz",
+   "min_L1": 0.04869546317484979,
+   "median_L1": 1.1410098833641094,
+   "max_L1": 1.793774414020939,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 1.3029,
+   "prototypes_used": 16,
+   "arm_seconds": 2.9
+  },
+  "Lu's 66-point RGB grid + learned ViT": {
+   "K": 66,
+   "codebook": "artifacts/codebooks/cb_rgbc_lu66_k66_s0_0c3faffb33.npz",
+   "min_L1": 0.19999999999999996,
+   "median_L1": 0.8,
+   "max_L1": 2.0,
+   "n_train": 1253,
+   "n_test": 417,
+   "params": 158274,
+   "train_s": 20.7,
+   "device": "cuda",
+   "selector_cpu_ms": 0.77705,
+   "prototypes_used": 50,
+   "arm_seconds": 159.0
+  },
+  "Lu's 66-point RGB grid + Lu's energy (code form) = Lu RT": {
+   "K": 66,
+   "codebook": "artifacts/codebooks/cb_rgbc_lu66_k66_s0_0c3faffb33.npz",
+   "min_L1": 0.19999999999999996,
+   "median_L1": 0.8,
+   "max_L1": 2.0,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 3.5638,
+   "prototypes_used": 61,
+   "arm_seconds": 3.7
+  },
+  "Lu's 66-point RGB grid + Lu's energy (brief's text)": {
+   "K": 66,
+   "codebook": "artifacts/codebooks/cb_rgbc_lu66_k66_s0_0c3faffb33.npz",
+   "min_L1": 0.19999999999999996,
+   "median_L1": 0.8,
+   "max_L1": 2.0,
+   "n_train": 1253,
+   "n_test": 417,
+   "selector_cpu_ms": 3.2262,
+   "prototypes_used": 59,
+   "arm_seconds": 3.5
+  }
+ },
+ "skipped": {},
+ "pool": "cfb98594ff",
+ "written": "2026-12-13 19:14"
+}
