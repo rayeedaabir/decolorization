@@ -29,7 +29,7 @@ same frame converted with each of the 96 weightings. P0 is BT.709. The yellow fr
 
 **PC (Ryzen 5 7600X)**
 
-[PC with cv2.decolor](VIDEO_LINK_ESM_2)
+https://github.com/user-attachments/assets/50f741a3-e762-4d38-b416-ffa834d5a3eb
 
 **Laptop (Ryzen 7 4700U)**
 
