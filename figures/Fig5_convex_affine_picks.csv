@@ -1,0 +1,9 @@
+rule,image,arm,E,difference,n_images
+90th percentile,data\UCM\Images\tenniscourt\tenniscourt49.tif,Simplex (convex) (reference),0.81477,0.067251,417
+90th percentile,data\UCM\Images\tenniscourt\tenniscourt49.tif,"Affine (negative weights allowed, sum-to-one, clipped)",0.882021,0.067251,417
+median,data\AID\data\Park\park_126.jpg,Simplex (convex) (reference),0.914131,0.012006,417
+median,data\AID\data\Park\park_126.jpg,"Affine (negative weights allowed, sum-to-one, clipped)",0.926137,0.012006,417
+10th percentile,data\AID\data\Viaduct\viaduct_213.jpg,Simplex (convex) (reference),0.959724,-0.010145,417
+10th percentile,data\AID\data\Viaduct\viaduct_213.jpg,"Affine (negative weights allowed, sum-to-one, clipped)",0.949579,-0.010145,417
+worst,data\AID\data\Desert\desert_186.jpg,Simplex (convex) (reference),0.570953,-0.301053,417
+worst,data\AID\data\Desert\desert_186.jpg,"Affine (negative weights allowed, sum-to-one, clipped)",0.2699,-0.301053,417
