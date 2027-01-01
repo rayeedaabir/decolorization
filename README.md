@@ -1,4 +1,4 @@
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2e4ad1e9-6cc5-4abc-bf25-65d8c33b9ea7" /># Per-Image Cue Weighting for Real-Time Decolorization on Edge Devices
+# Per-Image Cue Weighting for Real-Time Decolorization on Edge Devices
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22758732.svg)](https://doi.org/10.5281/zenodo.22758732)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
