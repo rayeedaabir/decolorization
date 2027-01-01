@@ -1,0 +1,13 @@
+set,rule,image,difference,E_proposed,best_other,E_best_other,n_images
+Color250,90th percentile,115.png,0.031575,0.873043,Lu 2014,0.841468,246
+Color250,median,144.png,-7.7e-05,0.911435,GPEP/COPD 2026,0.911512,246
+Color250,10th percentile,81.png,-0.050998,0.823901,GPEP/COPD 2026,0.874899,246
+Color250,worst,201.png,-0.225892,0.721214,Lu 2014,0.947106,246
+Cadik,90th percentile,IM2-color.png,0.0319,0.926943,cv2decolor,0.895043,25
+Cadik,median,Sunrise312.png,0.003825,0.837377,Lu RT (brief text),0.833552,25
+Cadik,10th percentile,ColorsPastel.png,-0.021335,0.890088,GPEP/COPD 2026,0.911423,25
+Cadik,worst,girl.png,-0.041527,0.868384,Rasche 2005,0.909911,25
+Kodak-24,90th percentile,kodim01.png,0.041588,0.911313,GPEP/COPD 2026,0.869725,24
+Kodak-24,median,kodim11.png,0.006643,0.891757,GPEP/COPD 2026,0.885114,24
+Kodak-24,10th percentile,kodim06.png,-0.016393,0.93622,GPEP/COPD 2026,0.952613,24
+Kodak-24,worst,kodim15.png,-0.02742,0.868528,cv2decolor,0.895948,24

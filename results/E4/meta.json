@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-16 20:54",
+ "data_zip": "data/Cadik_study/cadik08perceptualEvaluation-data.zip",
+ "data_sha256_16": "739804eca030dde3",
+ "results_zip": "data/Cadik_study/cadik08perceptualEvaluation-results.zip",
+ "results_sha256_16": "b9f0678c7ef9b314",
+ "images": [
+  "155_5572_jpg",
+  "25_color",
+  "arctichare",
+  "balls0_color",
+  "butterfly",
+  "C8TZ7768",
+  "ColorsPastel",
+  "ColorWheelEqLum200",
+  "DSCN9952",
+  "fruits",
+  "girl",
+  "IM2-color",
+  "impatient_color",
+  "kodim03",
+  "monarch",
+  "portrait_4v",
+  "ramp",
+  "serrano",
+  "Ski_TC8-03_sRGB",
+  "Sunrise312",
+  "text",
+  "tree_color",
+  "tulips",
+  "watch"
+ ],
+ "answer_files": 952,
+ "subjects": {
+  "ref-accuracy": 59,
+  "no_ref-preference": 60
+ },
+ "incomplete_files": [
+  "no_ref-preference/04/kodim03_pairs.csv (14 of 21 pairs unanswered)"
+ ],
+ "skipped_outputs": [],
+ "nr": true,
+ "min_match_r": 0.99
+}

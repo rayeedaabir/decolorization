@@ -1,0 +1,3 @@
+set_a,image_a,size_a,set_b,image_b,size_b,correlation
+Cadik,girl.png,390x260,Kodak-24,kodim15.png,768x512,0.999887
+Cadik,kodim03.png,390x260,Kodak-24,kodim03.png,768x512,0.999879

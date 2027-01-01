@@ -1,0 +1,9 @@
+set,n,against,spearman_rho,p,median_of_quantity,median_penalty,p_holm
+Color250,246,length of the weight vector |w|,-0.0381924,0.551048,1.25857,5.17162,1
+Color250,246,clipped pixels (%),0.509964,1.08927e-17,14.1336,5.17162,8.71419e-17
+Cadik,25,length of the weight vector |w|,0.0261891,0.901107,1.4618,3.5953,1
+Cadik,25,clipped pixels (%),0.0238462,0.909918,15.7198,3.5953,1
+Kodak-24,24,length of the weight vector |w|,-0.143575,0.503302,1.33965,2.06458,1
+Kodak-24,24,clipped pixels (%),0.424348,0.0387601,3.26589,2.06458,0.232561
+All,295,length of the weight vector |w|,-0.0558202,0.339367,1.31606,4.2662,1
+All,295,clipped pixels (%),0.46595,2.64168e-17,13.4183,4.2662,1.84917e-16

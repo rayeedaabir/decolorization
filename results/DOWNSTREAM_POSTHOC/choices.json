@@ -1,0 +1,222 @@
+{
+ "Flowers102/fixed": {
+  "dataset": "Flowers102",
+  "arm": "fixed",
+  "prototype": 4,
+  "share_of_training_pictures_pct": 14.117647058823529,
+  "prototypes_used_on_training_pictures": 79,
+  "training_pictures": 1020,
+  "weights": "-0.105 +0.067 -0.185 +1.223",
+  "split": "official"
+ },
+ "Flowers102/fixed_lite": {
+  "dataset": "Flowers102",
+  "arm": "fixed_lite",
+  "prototype": 87,
+  "share_of_training_pictures_pct": 4.117647058823529,
+  "prototypes_used_on_training_pictures": 95,
+  "training_pictures": 1020,
+  "weights": "+0.959 -0.729 +0.770",
+  "split": "official"
+ },
+ "UCM/fixed/s0": {
+  "dataset": "UCM",
+  "arm": "fixed",
+  "prototype": 55,
+  "share_of_training_pictures_pct": 15.10204081632653,
+  "prototypes_used_on_training_pictures": 55,
+  "training_pictures": 1470,
+  "weights": "+0.185 +1.283 -0.420 -0.048",
+  "split": "seed 0"
+ },
+ "UCM/fixed_lite/s0": {
+  "dataset": "UCM",
+  "arm": "fixed_lite",
+  "prototype": 9,
+  "share_of_training_pictures_pct": 9.115646258503402,
+  "prototypes_used_on_training_pictures": 72,
+  "training_pictures": 1470,
+  "weights": "+0.266 +1.126 -0.392",
+  "split": "seed 0"
+ },
+ "UCM/fixed/s1": {
+  "dataset": "UCM",
+  "arm": "fixed",
+  "prototype": 55,
+  "share_of_training_pictures_pct": 15.238095238095237,
+  "prototypes_used_on_training_pictures": 55,
+  "training_pictures": 1470,
+  "weights": "+0.185 +1.283 -0.420 -0.048",
+  "split": "seed 1"
+ },
+ "UCM/fixed_lite/s1": {
+  "dataset": "UCM",
+  "arm": "fixed_lite",
+  "prototype": 9,
+  "share_of_training_pictures_pct": 8.36734693877551,
+  "prototypes_used_on_training_pictures": 72,
+  "training_pictures": 1470,
+  "weights": "+0.266 +1.126 -0.392",
+  "split": "seed 1"
+ },
+ "UCM/fixed/s2": {
+  "dataset": "UCM",
+  "arm": "fixed",
+  "prototype": 55,
+  "share_of_training_pictures_pct": 15.170068027210885,
+  "prototypes_used_on_training_pictures": 56,
+  "training_pictures": 1470,
+  "weights": "+0.185 +1.283 -0.420 -0.048",
+  "split": "seed 2"
+ },
+ "UCM/fixed_lite/s2": {
+  "dataset": "UCM",
+  "arm": "fixed_lite",
+  "prototype": 9,
+  "share_of_training_pictures_pct": 8.435374149659864,
+  "prototypes_used_on_training_pictures": 70,
+  "training_pictures": 1470,
+  "weights": "+0.266 +1.126 -0.392",
+  "split": "seed 2"
+ },
+ "UCM/fixed/s3": {
+  "dataset": "UCM",
+  "arm": "fixed",
+  "prototype": 55,
+  "share_of_training_pictures_pct": 15.4421768707483,
+  "prototypes_used_on_training_pictures": 54,
+  "training_pictures": 1470,
+  "weights": "+0.185 +1.283 -0.420 -0.048",
+  "split": "seed 3"
+ },
+ "UCM/fixed_lite/s3": {
+  "dataset": "UCM",
+  "arm": "fixed_lite",
+  "prototype": 9,
+  "share_of_training_pictures_pct": 8.02721088435374,
+  "prototypes_used_on_training_pictures": 71,
+  "training_pictures": 1470,
+  "weights": "+0.266 +1.126 -0.392",
+  "split": "seed 3"
+ },
+ "UCM/fixed/s4": {
+  "dataset": "UCM",
+  "arm": "fixed",
+  "prototype": 55,
+  "share_of_training_pictures_pct": 15.510204081632653,
+  "prototypes_used_on_training_pictures": 54,
+  "training_pictures": 1470,
+  "weights": "+0.185 +1.283 -0.420 -0.048",
+  "split": "seed 4"
+ },
+ "UCM/fixed_lite/s4": {
+  "dataset": "UCM",
+  "arm": "fixed_lite",
+  "prototype": 9,
+  "share_of_training_pictures_pct": 8.231292517006803,
+  "prototypes_used_on_training_pictures": 72,
+  "training_pictures": 1470,
+  "weights": "+0.266 +1.126 -0.392",
+  "split": "seed 4"
+ },
+ "AID/fixed/s0": {
+  "dataset": "AID",
+  "arm": "fixed",
+  "prototype": 15,
+  "share_of_training_pictures_pct": 8.090337335620355,
+  "prototypes_used_on_training_pictures": 78,
+  "training_pictures": 6996,
+  "weights": "+0.355 +1.001 -0.343 -0.013",
+  "split": "seed 0"
+ },
+ "AID/fixed_lite/s0": {
+  "dataset": "AID",
+  "arm": "fixed_lite",
+  "prototype": 47,
+  "share_of_training_pictures_pct": 5.174385363064609,
+  "prototypes_used_on_training_pictures": 88,
+  "training_pictures": 6996,
+  "weights": "+0.579 +0.879 -0.458",
+  "split": "seed 0"
+ },
+ "AID/fixed/s1": {
+  "dataset": "AID",
+  "arm": "fixed",
+  "prototype": 15,
+  "share_of_training_pictures_pct": 8.218982275586049,
+  "prototypes_used_on_training_pictures": 80,
+  "training_pictures": 6996,
+  "weights": "+0.355 +1.001 -0.343 -0.013",
+  "split": "seed 1"
+ },
+ "AID/fixed_lite/s1": {
+  "dataset": "AID",
+  "arm": "fixed_lite",
+  "prototype": 47,
+  "share_of_training_pictures_pct": 5.160091480846198,
+  "prototypes_used_on_training_pictures": 89,
+  "training_pictures": 6996,
+  "weights": "+0.579 +0.879 -0.458",
+  "split": "seed 1"
+ },
+ "AID/fixed/s2": {
+  "dataset": "AID",
+  "arm": "fixed",
+  "prototype": 15,
+  "share_of_training_pictures_pct": 7.918810748999428,
+  "prototypes_used_on_training_pictures": 78,
+  "training_pictures": 6996,
+  "weights": "+0.355 +1.001 -0.343 -0.013",
+  "split": "seed 2"
+ },
+ "AID/fixed_lite/s2": {
+  "dataset": "AID",
+  "arm": "fixed_lite",
+  "prototype": 47,
+  "share_of_training_pictures_pct": 4.931389365351629,
+  "prototypes_used_on_training_pictures": 89,
+  "training_pictures": 6996,
+  "weights": "+0.579 +0.879 -0.458",
+  "split": "seed 2"
+ },
+ "AID/fixed/s3": {
+  "dataset": "AID",
+  "arm": "fixed",
+  "prototype": 15,
+  "share_of_training_pictures_pct": 8.204688393367638,
+  "prototypes_used_on_training_pictures": 81,
+  "training_pictures": 6996,
+  "weights": "+0.355 +1.001 -0.343 -0.013",
+  "split": "seed 3"
+ },
+ "AID/fixed_lite/s3": {
+  "dataset": "AID",
+  "arm": "fixed_lite",
+  "prototype": 47,
+  "share_of_training_pictures_pct": 5.131503716409377,
+  "prototypes_used_on_training_pictures": 89,
+  "training_pictures": 6996,
+  "weights": "+0.579 +0.879 -0.458",
+  "split": "seed 3"
+ },
+ "AID/fixed/s4": {
+  "dataset": "AID",
+  "arm": "fixed",
+  "prototype": 15,
+  "share_of_training_pictures_pct": 7.9616923956546595,
+  "prototypes_used_on_training_pictures": 79,
+  "training_pictures": 6996,
+  "weights": "+0.355 +1.001 -0.343 -0.013",
+  "split": "seed 4"
+ },
+ "AID/fixed_lite/s4": {
+  "dataset": "AID",
+  "arm": "fixed_lite",
+  "prototype": 47,
+  "share_of_training_pictures_pct": 5.131503716409377,
+  "prototypes_used_on_training_pictures": 88,
+  "training_pictures": 6996,
+  "weights": "+0.579 +0.879 -0.458",
+  "split": "seed 4"
+ }
+}

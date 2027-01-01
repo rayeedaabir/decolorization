@@ -1,0 +1,49 @@
+figure,study,rule,image,arm,prototype,E_in_csv,E_redrawn,same,difference_last_minus_first,n_images
+weights,D5,90th percentile,data\UCM\Images\tenniscourt\tenniscourt49.tif,Simplex (convex) (reference),8,0.81477,0.81477,yes,0.067251,417
+weights,D5,90th percentile,data\UCM\Images\tenniscourt\tenniscourt49.tif,"Affine (negative weights allowed, sum-to-one, clipped)",12,0.882021,0.882021,yes,0.067251,417
+weights,D5,median,data\AID\data\Park\park_126.jpg,Simplex (convex) (reference),8,0.914131,0.914131,yes,0.012006,417
+weights,D5,median,data\AID\data\Park\park_126.jpg,"Affine (negative weights allowed, sum-to-one, clipped)",12,0.926137,0.926137,yes,0.012006,417
+weights,D5,10th percentile,data\AID\data\Viaduct\viaduct_213.jpg,Simplex (convex) (reference),11,0.959724,0.959724,yes,-0.010145,417
+weights,D5,10th percentile,data\AID\data\Viaduct\viaduct_213.jpg,"Affine (negative weights allowed, sum-to-one, clipped)",5,0.949579,0.949579,yes,-0.010145,417
+weights,D5,worst,data\AID\data\Desert\desert_186.jpg,Simplex (convex) (reference),3,0.570953,0.570953,yes,-0.301053,417
+weights,D5,worst,data\AID\data\Desert\desert_186.jpg,"Affine (negative weights allowed, sum-to-one, clipped)",0,0.2699,0.2699,yes,-0.301053,417
+selector,A2,90th percentile,data\DIV2K\DIV2K_train_HR\0407.png,"RGB + C, affine, learned ViT",12,0.820928,0.820928,yes,0.024794,417
+selector,A2,90th percentile,data\DIV2K\DIV2K_train_HR\0407.png,"RGB + C, affine, Lu's energy (brief)",4,0.845722,0.845722,yes,0.024794,417
+selector,A2,median,data\UCM\Images\chaparral\chaparral19.tif,"RGB + C, affine, learned ViT",0,0.956314,0.956314,yes,0,417
+selector,A2,median,data\UCM\Images\chaparral\chaparral19.tif,"RGB + C, affine, Lu's energy (brief)",0,0.956314,0.956314,yes,0,417
+selector,A2,10th percentile,data\AID\data\BaseballField\baseballfield_118.jpg,"RGB + C, affine, learned ViT",12,0.914764,0.914764,yes,-0.007422,417
+selector,A2,10th percentile,data\AID\data\BaseballField\baseballfield_118.jpg,"RGB + C, affine, Lu's energy (brief)",1,0.907342,0.907342,yes,-0.007422,417
+selector,A2,worst,data\DIV2K\DIV2K_train_HR\0048.png,"RGB + C, affine, learned ViT",15,0.75318,0.75318,yes,-0.137698,417
+selector,A2,worst,data\DIV2K\DIV2K_train_HR\0048.png,"RGB + C, affine, Lu's energy (brief)",6,0.615482,0.615482,yes,-0.137698,417
+codebook_size,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0360.png,K = 16,12,0.804511,0.804511,yes,0.021347,417
+codebook_size,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0360.png,K = 96,1,0.825858,0.825858,yes,0.021347,417
+codebook_size,A3,median,data\DIV2K\DIV2K_train_HR\0414.png,K = 16,1,0.888584,0.888584,yes,0.002061,417
+codebook_size,A3,median,data\DIV2K\DIV2K_train_HR\0414.png,K = 96,69,0.890645,0.890645,yes,0.002061,417
+codebook_size,A3,10th percentile,data\DIV2K\DIV2K_train_HR\0236.png,K = 16,8,0.933014,0.933014,yes,-0.005133,417
+codebook_size,A3,10th percentile,data\DIV2K\DIV2K_train_HR\0236.png,K = 96,43,0.927881,0.927881,yes,-0.005133,417
+codebook_size,A3,worst,data\UCM\Images\golfcourse\golfcourse56.tif,K = 16,1,0.684327,0.684327,yes,-0.092506,417
+codebook_size,A3,worst,data\UCM\Images\golfcourse\golfcourse56.tif,K = 96,44,0.591821,0.591821,yes,-0.092506,417
+clipping_cap,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0189.png,"Energy on the clipped grey, clipping cap 2 %",51,0.870098,0.870098,yes,0.021674,417
+clipping_cap,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0189.png,"Energy on the clipped grey, clipping cap 5 %",51,0.870098,0.870098,yes,0.021674,417
+clipping_cap,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0189.png,"Energy on the clipped grey, clipping cap 10 %",51,0.870098,0.870098,yes,0.021674,417
+clipping_cap,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0189.png,Energy on the clipped grey (what is shown),2,0.891772,0.891772,yes,0.021674,417
+clipping_cap,A3,median,data\UCM\Images\agricultural\agricultural82.tif,"Energy on the clipped grey, clipping cap 2 %",0,0.832142,0.832142,yes,0,417
+clipping_cap,A3,median,data\UCM\Images\agricultural\agricultural82.tif,"Energy on the clipped grey, clipping cap 5 %",0,0.832142,0.832142,yes,0,417
+clipping_cap,A3,median,data\UCM\Images\agricultural\agricultural82.tif,"Energy on the clipped grey, clipping cap 10 %",0,0.832142,0.832142,yes,0,417
+clipping_cap,A3,median,data\UCM\Images\agricultural\agricultural82.tif,Energy on the clipped grey (what is shown),0,0.832142,0.832142,yes,0,417
+clipping_cap,A3,10th percentile,data\AID\data\Center\center_56.jpg,"Energy on the clipped grey, clipping cap 2 %",22,0.95453,0.95453,yes,0,417
+clipping_cap,A3,10th percentile,data\AID\data\Center\center_56.jpg,"Energy on the clipped grey, clipping cap 5 %",22,0.95453,0.95453,yes,0,417
+clipping_cap,A3,10th percentile,data\AID\data\Center\center_56.jpg,"Energy on the clipped grey, clipping cap 10 %",22,0.95453,0.95453,yes,0,417
+clipping_cap,A3,10th percentile,data\AID\data\Center\center_56.jpg,Energy on the clipped grey (what is shown),22,0.95453,0.95453,yes,0,417
+clipping_cap,A3,worst,data\DIV2K\DIV2K_train_HR\0385.png,"Energy on the clipped grey, clipping cap 2 %",3,0.887405,0.887405,yes,-0.01099,417
+clipping_cap,A3,worst,data\DIV2K\DIV2K_train_HR\0385.png,"Energy on the clipped grey, clipping cap 5 %",3,0.887405,0.887405,yes,-0.01099,417
+clipping_cap,A3,worst,data\DIV2K\DIV2K_train_HR\0385.png,"Energy on the clipped grey, clipping cap 10 %",3,0.887405,0.887405,yes,-0.01099,417
+clipping_cap,A3,worst,data\DIV2K\DIV2K_train_HR\0385.png,Energy on the clipped grey (what is shown),2,0.876415,0.876415,yes,-0.01099,417
+cue_bank,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0475.png,RGB only (A2's twin),31,0.861205,0.861205,yes,0.022353,417
+cue_bank,A3,90th percentile,data\DIV2K\DIV2K_train_HR\0475.png,"RGB + C, affine, K = 64, Lu's energy (A2's best) (reference)",61,0.883558,0.883558,yes,0.022353,417
+cue_bank,A3,median,data\DIV2K\DIV2K_train_HR\0446.png,RGB only (A2's twin),44,0.927003,0.927003,yes,0.002841,417
+cue_bank,A3,median,data\DIV2K\DIV2K_train_HR\0446.png,"RGB + C, affine, K = 64, Lu's energy (A2's best) (reference)",4,0.929844,0.929844,yes,0.002841,417
+cue_bank,A3,10th percentile,data\AID\data\BaseballField\baseballfield_111.jpg,RGB only (A2's twin),34,0.916245,0.916245,yes,-0.01216,417
+cue_bank,A3,10th percentile,data\AID\data\BaseballField\baseballfield_111.jpg,"RGB + C, affine, K = 64, Lu's energy (A2's best) (reference)",60,0.904085,0.904085,yes,-0.01216,417
+cue_bank,A3,worst,data\DIV2K\DIV2K_train_HR\0048.png,RGB only (A2's twin),49,0.859352,0.859352,yes,-0.14756,417
+cue_bank,A3,worst,data\DIV2K\DIV2K_train_HR\0048.png,"RGB + C, affine, K = 64, Lu's energy (A2's best) (reference)",20,0.711792,0.711792,yes,-0.14756,417

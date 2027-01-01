@@ -1,0 +1,10 @@
+set,tau_range,rank_of_proposed,n_methods,E_proposed,best_baseline,E_best_baseline,p,best_other_authors,E_best_other_authors,p_other_authors,p_holm,p_holm_other_authors
+Color250,{1..15},2,17,0.919697,GPEP/COPD 2026,0.92365,0.295189,GPEP/COPD 2026,0.92365,0.295189,1,0.885567
+Color250,{1..40} (reference),1,17,0.87792,"Proposed, RGB only (frozen)",0.867866,0.395886,GPEP/COPD 2026,0.862847,1.00769e-07,1,8.06155e-07
+Color250,{5..40},1,17,0.869938,"Proposed, RGB only (frozen)",0.859059,0.299337,GPEP/COPD 2026,0.85184,5.05421e-09,1,4.54879e-08
+Cadik,{1..15},1,18,0.929314,GPEP/COPD 2026,0.928074,0.936803,GPEP/COPD 2026,0.928074,0.936803,1,1
+Cadik,{1..40} (reference),1,18,0.882105,"Proposed, RGB only (frozen)",0.874033,0.380984,GPEP/COPD 2026,0.851724,0.000714958,1,0.00428975
+Cadik,{5..40},1,18,0.873997,"Proposed, RGB only (frozen)",0.86491,0.230361,GPEP/COPD 2026,0.838834,0.000376403,1,0.00263482
+Kodak-24,{1..15},1,11,0.922307,GPEP/COPD 2026,0.92016,0.833373,GPEP/COPD 2026,0.92016,0.833373,1,1
+Kodak-24,{1..40} (reference),1,11,0.883405,"Proposed, RGB only (frozen)",0.874043,0.264343,GPEP/COPD 2026,0.862068,0.0087148,1,0.0396025
+Kodak-24,{5..40},1,11,0.874986,"Proposed, RGB only (frozen)",0.864715,0.240533,GPEP/COPD 2026,0.85101,0.0079205,1,0.0396025

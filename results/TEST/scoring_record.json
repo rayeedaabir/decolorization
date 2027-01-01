@@ -1,0 +1,36 @@
+[
+ {
+  "when": "2026-12-16 20:46",
+  "deployed_sha": "9ca29e074b74",
+  "sets": [
+   "Color250",
+   "Cadik",
+   "Kodak-24"
+  ]
+ },
+ {
+  "when": "2026-12-26 01:20",
+  "deployed_sha": "9ca29e074b74",
+  "sets": [
+   "Color250",
+   "Cadik",
+   "Kodak-24"
+  ],
+  "official_code": []
+ },
+ {
+  "when": "2026-12-28 05:16",
+  "deployed_sha": "9ca29e074b74",
+  "sets": [
+   "Color250",
+   "Cadik",
+   "Kodak-24"
+  ],
+  "official_code": [
+   "dcn_a",
+   "dcn_b",
+   "dcn_c",
+   "gpep_copd"
+  ]
+ }
+]

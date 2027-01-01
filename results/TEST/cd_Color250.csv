@@ -1,0 +1,18 @@
+method,avg_rank
+Proposed (frozen),3.34553
+"Proposed, RGB only (frozen)",3.5122
+GPEP/COPD 2026,4.08943
+Lu RT (brief text),6.07317
+Lu 2014,7.57317
+Lu RT (code),8.27236
+DeColorful-Net (expert A),8.71545
+Lu 2012,9.73577
+Smith 2008,9.87805
+cv2decolor,10.0041
+CIE Y,10.2358
+BT.709 + stretch,10.4085
+Grundland 2007,10.8415
+DeColorful-Net (expert B),12.2886
+BT.709,12.2947
+DeColorful-Net (expert C),12.4024
+Gooch 2005,13.3293

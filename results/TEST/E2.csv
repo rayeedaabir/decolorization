@@ -1,0 +1,19 @@
+set,definition,CCPR_iso_proposed,best_baseline,CCPR_iso_best_baseline,best_other_authors,CCPR_iso_best_other_authors,rank_of_proposed,kendall_tau_vs_reference
+Color250,dL* <= 0.5,0.434562,"Proposed, RGB only (frozen)",0.397345,Lu RT (brief text),0.287663,1,0.985294
+Color250,dL* <= 1,0.433947,"Proposed, RGB only (frozen)",0.397919,Lu RT (brief text),0.290207,1,0.985294
+Color250,dL* <= 2 (reference),0.439047,"Proposed, RGB only (frozen)",0.399075,Lu RT (brief text),0.29593,1,1
+Color250,dL* <= 3,0.441975,"Proposed, RGB only (frozen)",0.404415,Lu RT (brief text),0.302001,1,0.985294
+Color250,dL* <= 5,0.456196,"Proposed, RGB only (frozen)",0.420019,Lu RT (brief text),0.320757,1,0.955882
+Color250,d(BT.709 luma) <= 2,0.444703,"Proposed, RGB only (frozen)",0.406133,Lu RT (brief text),0.302714,1,0.941176
+Cadik,dL* <= 0.5,0.578685,"Proposed, RGB only (frozen)",0.520247,GPEP/COPD 2026,0.392408,1,1
+Cadik,dL* <= 1,0.579245,"Proposed, RGB only (frozen)",0.522012,GPEP/COPD 2026,0.39342,1,1
+Cadik,dL* <= 2 (reference),0.581056,"Proposed, RGB only (frozen)",0.524778,GPEP/COPD 2026,0.398058,1,1
+Cadik,dL* <= 3,0.582242,"Proposed, RGB only (frozen)",0.525947,GPEP/COPD 2026,0.402748,1,1
+Cadik,dL* <= 5,0.586969,"Proposed, RGB only (frozen)",0.532302,GPEP/COPD 2026,0.41563,1,0.986928
+Cadik,d(BT.709 luma) <= 2,0.568656,"Proposed, RGB only (frozen)",0.512186,GPEP/COPD 2026,0.392842,1,0.908497
+Kodak-24,dL* <= 0.5,0.283704,"Proposed, RGB only (frozen)",0.270593,DeColorful-Net (expert A),0.197074,1,0.963636
+Kodak-24,dL* <= 1,0.285368,"Proposed, RGB only (frozen)",0.272556,DeColorful-Net (expert A),0.199027,1,0.963636
+Kodak-24,dL* <= 2 (reference),0.289804,"Proposed, RGB only (frozen)",0.276846,DeColorful-Net (expert A),0.202175,1,1
+Kodak-24,dL* <= 3,0.295351,"Proposed, RGB only (frozen)",0.282207,DeColorful-Net (expert A),0.20574,1,0.963636
+Kodak-24,dL* <= 5,0.309407,"Proposed, RGB only (frozen)",0.295661,DeColorful-Net (expert A),0.216791,1,0.963636
+Kodak-24,d(BT.709 luma) <= 2,0.262307,"Proposed, RGB only (frozen)",0.251253,DeColorful-Net (expert A),0.231488,1,0.963636

@@ -1,0 +1,7 @@
+set,method,images,median_pct,mean_pct,mean_above_1_pct,mean_below_0_pct,median_half_level_pct,images_over_10_pct,images_over_25_pct,median_pct_lowest_seed,median_pct_highest_seed,seeds
+Color250,"Proposed (R, G, B, Chroma)",250,14.0745,20.2062,13.473,6.73327,13.6213,59.6,27.2,12.8176,14.0745,5
+Color250,RGB-only variant,250,7.96934,12.1851,7.50902,4.67607,7.84054,43.2,11.6,7.81187,8.33738,5
+Cadik,"Proposed (R, G, B, Chroma)",25,15.7198,24.2377,16.8391,7.39862,15.5194,80,40,15.0881,17.5888,5
+Cadik,RGB-only variant,25,9.40281,15.413,6.51411,8.89886,9.38633,44,20,9.23736,15.0224,5
+Kodak-24,"Proposed (R, G, B, Chroma)",24,3.26589,5.57951,3.38373,2.19578,3.10186,12.5,8.33333,2.40351,4.15421,5
+Kodak-24,RGB-only variant,24,2.1904,5.82456,2.87856,2.946,1.99013,16.6667,8.33333,1.54877,2.35914,5

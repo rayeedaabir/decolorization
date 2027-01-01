@@ -1,0 +1,10 @@
+set,image,E_proposed,E_bt709,difference,below_bt709
+Color250,29.png,0.705563,0.856961,-0.151398,yes
+Color250,201.png,0.721214,0.861024,-0.13981,yes
+Color250,247.png,0.857234,0.971731,-0.114497,yes
+Cadik,butterfly.png,0.88781,0.902045,-0.014235,yes
+Cadik,34445.png,0.92251,0.920821,0.001689,no (the smallest gain)
+Cadik,girl.png,0.868384,0.86651,0.001874,no (the smallest gain)
+Kodak-24,kodim06.png,0.93622,0.940482,-0.004262,yes
+Kodak-24,kodim20.png,0.938311,0.937906,0.000405,no (the smallest gain)
+Kodak-24,kodim15.png,0.868528,0.865082,0.003446,no (the smallest gain)

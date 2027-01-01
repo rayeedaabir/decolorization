@@ -1,0 +1,21 @@
+method,source,version_of,Color250,Cadik,Kodak-24
+BT.709,run by us,,250,25,24
+BT.709 + stretch,run by us,,250,25,24
+Bala 2004,authors' released pictures,,0,25,0
+CIE Y,authors' released pictures,,250,25,0
+DeColorful-Net (expert A),"official code, run by us",DeColorful-Net,250,25,24
+DeColorful-Net (expert B),"official code, run by us",DeColorful-Net,250,25,24
+DeColorful-Net (expert C),"official code, run by us",DeColorful-Net,250,25,24
+GPEP/COPD 2026,"official code, run by us",,250,25,24
+Gooch 2005,authors' released pictures,,250,25,0
+Grundland 2007,authors' released pictures,,250,25,0
+Lu 2012,authors' released pictures,,250,0,0
+Lu 2014,authors' released pictures,,250,0,0
+Lu RT (brief text),run by us,Lu RT,250,25,24
+Lu RT (code),run by us,Lu RT,250,25,24
+Neumann 2007,authors' released pictures,,0,25,0
+Proposed (frozen),run by us,,250,25,24
+"Proposed, RGB only (frozen)",run by us,Proposed,250,25,24
+Rasche 2005,authors' released pictures,,0,25,0
+Smith 2008,authors' released pictures,,250,25,0
+cv2decolor,run by us,,250,25,24
