@@ -1,0 +1,69 @@
+{
+ "timestamp": "2026-12-29 01:08:26",
+ "host": "raspberry-pi-5",
+ "os": "Linux-6.18.39+rpt-rpi-2712-aarch64-with-glibc2.41",
+ "machine": "aarch64",
+ "processor": "",
+ "python": "3.13.5",
+ "numpy": "2.2.4",
+ "argv": "bench_pipeline.py --images data/Color250_rgb --model models/final_np.npz --model-lite models/lite_np.npz --methods bt709,cv2decolor,lu_rt,lu_rt_brief,lu_rt_brief_fast,ours,ours_fast,ours_lite,ours_lite_fast --threads 1 --label pi5-sizes --sizes 256 512 1024 --n 50",
+ "cv2": "5.1.0",
+ "torch": null,
+ "PIL": "11.1.0",
+ "cpu_logical": 4,
+ "cpu_physical": 4,
+ "cpu_freq_mhz": {
+  "current": 2400.0,
+  "min": 1500.0,
+  "max": 2400.0
+ },
+ "on_battery": null,
+ "battery_percent": null,
+ "power_plan": null,
+ "pi_throttled": "throttled=0x0",
+ "threads": {
+  "requested_threads": 1,
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "VECLIB_MAXIMUM_THREADS": "1",
+   "BLIS_NUM_THREADS": "1"
+  },
+  "cuda_visible_devices": "",
+  "cv2_threads": 1,
+  "blas_pools": "threadpoolctl not installed (optional)",
+  "affinity": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "label": "pi5-sizes",
+ "device": {
+  "kind": "raspberry_pi",
+  "model": "Raspberry Pi 5 Model B Rev 1.0",
+  "os": "Linux-6.18.39+rpt-rpi-2712-aarch64-with-glibc2.41",
+  "arch": "aarch64",
+  "physical_cores": 4,
+  "logical_cores": 4,
+  "ram_gb": 7.9,
+  "has_battery": false,
+  "on_battery": false
+ },
+ "sizes": [
+  256,
+  512,
+  1024
+ ],
+ "n": 50,
+ "warmup": 20,
+ "affinity": null,
+ "images": "data/Color250_rgb",
+ "ours_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B+CHROMA (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, reference path",
+ "ours_fast_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B+CHROMA (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, fast path",
+ "ours_lite_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, reference path",
+ "ours_lite_fast_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, fast path"
+}

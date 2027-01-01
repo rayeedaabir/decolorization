@@ -1,0 +1,4 @@
+label,method,size,threads,stage,n,median_ms,p95_ms,mean_ms,sd_ms,min_ms,max_ms,fps_at_median,drift_last_vs_first_quarter,throttle_flag
+pc-GPU,decolorful_net,256,GPU,total,50,42.0025,43.375,42.2985,0.671383,41.6354,45.2706,23.8081,-0.00841519,False
+pc-GPU,decolorful_net,512,GPU,total,50,42.9613,46.709,43.4503,1.26474,42.4367,47.2261,23.2767,-0.00846205,False
+pc-GPU,decolorful_net,1024,GPU,total,50,58.7377,60.6258,58.8249,1.1805,57.0924,61.726,17.0248,-0.00735077,False

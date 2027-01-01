@@ -1,0 +1,96 @@
+{
+ "timestamp": "2026-12-28 05:13:53",
+ "host": "pc",
+ "os": "Windows-11-10.0.26300-SP0",
+ "machine": "AMD64",
+ "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "python": "3.14.5",
+ "numpy": "2.4.4",
+ "argv": "bench_pipeline.py --images data\\Color250_rgb --model models\\final_np.npz --model-lite models\\lite_np.npz --threads 1 --label pc-C-sizes --sizes 256 512 1024 --n 50 --methods bt709,cv2decolor,lu_rt_brief,lu_rt_brief_fast,gpep_copd,ours,ours_fast,ours_lite,ours_lite_fast",
+ "cv2": "5.0.0",
+ "torch": "2.13.0+cu126",
+ "PIL": "12.2.0",
+ "cpu_logical": 12,
+ "cpu_physical": 6,
+ "cpu_freq_mhz": {
+  "current": 4701.0,
+  "min": 0.0,
+  "max": 4701.0
+ },
+ "on_battery": null,
+ "battery_percent": null,
+ "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+ "pi_throttled": null,
+ "threads": {
+  "requested_threads": 1,
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "VECLIB_MAXIMUM_THREADS": "1",
+   "BLIS_NUM_THREADS": "1"
+  },
+  "cuda_visible_devices": "",
+  "cv2_threads": 1,
+  "torch_threads": 1,
+  "torch_interop_threads": 1,
+  "torch_cuda_available": true,
+  "blas_pools": [
+   {
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "version": "0.3.31.188.0"
+   },
+   {
+    "internal_api": "openmp",
+    "num_threads": 1,
+    "version": null
+   },
+   {
+    "internal_api": "openmp",
+    "num_threads": 1,
+    "version": null
+   }
+  ],
+  "affinity": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "label": "pc-C-sizes",
+ "device": {
+  "kind": "desktop",
+  "model": "AMD Ryzen 5 7600X 6-Core Processor",
+  "os": "Windows-11-10.0.26300-SP0",
+  "arch": "AMD64",
+  "physical_cores": 6,
+  "logical_cores": 12,
+  "ram_gb": 31.1,
+  "has_battery": false,
+  "on_battery": false
+ },
+ "sizes": [
+  256,
+  512,
+  1024
+ ],
+ "n": 50,
+ "warmup": 20,
+ "affinity": null,
+ "images": "data\\Color250_rgb",
+ "ours_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B+CHROMA (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, reference path",
+ "ours_fast_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B+CHROMA (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, fast path",
+ "ours_lite_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, reference path",
+ "ours_lite_fast_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, fast path"
+}

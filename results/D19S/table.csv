@@ -1,0 +1,22 @@
+clip,smoothing,switches_per_100_frames,switches_inside_scenes_per_100,mean_E,changes_that_need_a_new_choice,frames_until_followed_median,frames_until_followed_max,never_followed,E_change_in_the_first_half_second
+Scene clip,None (reference),19.1867,18.2609,0.876716,15,0,0,0,0
+Scene clip,"EMA, alpha = 0.5",12.9301,9.56522,0.876325,15,2,7,0,-0.000330138
+Scene clip,"EMA, alpha = 0.8",8.8634,5.7971,0.874102,15,6,19,0,0.00014737
+Scene clip,"Hysteresis, lead > 10 % of the frame's score range (D19's rule)",0.729927,0.144928,0.86435,15,0,42,9,0.00442812
+Scene clip,"Hysteresis, lead > 0.025",12.4088,10.5797,0.877046,15,0,1,0,0.000295678
+Scene clip,"Hysteresis, lead > 0.05",10.219,8.55072,0.876885,15,0,0,0,6.21271e-05
+Scene clip,"Hysteresis, lead > 0.1",7.92492,6.52174,0.876671,15,0,0,0,9.91256e-05
+Demo clip,None (reference),1.95016,1.94805,0.929415,,,,,
+Demo clip,"EMA, alpha = 0.5",1.08342,1.08225,0.929429,,,,,
+Demo clip,"EMA, alpha = 0.8",0.650054,0.649351,0.929471,,,,,
+Demo clip,"Hysteresis, lead > 10 % of the frame's score range (D19's rule)",0,0,0.92967,,,,,
+Demo clip,"Hysteresis, lead > 0.025",0.866739,0.865801,0.929426,,,,,
+Demo clip,"Hysteresis, lead > 0.05",0.866739,0.865801,0.929418,,,,,
+Demo clip,"Hysteresis, lead > 0.1",0.650054,0.649351,0.929505,,,,,
+Recorded clip,None (reference),17.6024,9.97151,0.892319,26,0,0,0,0
+Recorded clip,"EMA, alpha = 0.5",12.7086,6.66667,0.894852,25,1,11,0,0.00776918
+Recorded clip,"EMA, alpha = 0.8",8.34598,3.30484,0.893476,25,2,19,2,0.00278965
+Recorded clip,"Hysteresis, lead > 10 % of the frame's score range (D19's rule)",0.569044,0.2849,0.860215,25,2,75,11,-0.0412903
+Recorded clip,"Hysteresis, lead > 0.025",9.1047,3.76068,0.892334,25,0,12,0,0.00410183
+Recorded clip,"Hysteresis, lead > 0.05",7.43551,3.01994,0.892409,25,0,12,0,-0.000194441
+Recorded clip,"Hysteresis, lead > 0.1",5.50076,2.16524,0.889119,25,0,13,3,-0.00360558

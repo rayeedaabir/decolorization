@@ -1,0 +1,5 @@
+smoothing,frames,switches_per_100,mean_E_per_frame,added_ms,visible_flicker
+None (reference),924,1.95016,0.929415,0.0048,judge by eye (live_demo.py --smooth ... --record)
+EMA on Lu's energies (alpha = 0.5),924,1.08342,0.929429,0.0075,judge by eye (live_demo.py --smooth ... --record)
+EMA on Lu's energies (alpha = 0.8),924,0.650054,0.929471,0.0075,judge by eye (live_demo.py --smooth ... --record)
+Hysteresis (switch only if the new winner leads by > 10 % of the frame's score range),924,0,0.92967,0.0106,judge by eye (live_demo.py --smooth ... --record)

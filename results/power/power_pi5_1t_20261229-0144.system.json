@@ -1,0 +1,50 @@
+{
+ "timestamp": "2026-12-29 01:44:14",
+ "host": "raspberry-pi-5",
+ "os": "Linux-6.18.39+rpt-rpi-2712-aarch64-with-glibc2.41",
+ "machine": "aarch64",
+ "processor": "",
+ "python": "3.13.5",
+ "numpy": "2.2.4",
+ "argv": "pi_power_bench.py --images data/Color250_rgb --sizes 160,224,256,512 --duration 60 --methods bt709,ours_fast,ours_lite_fast,lu_rt_brief_fast,cv2decolor",
+ "cv2": "5.1.0",
+ "torch": null,
+ "PIL": "11.1.0",
+ "cpu_logical": 4,
+ "cpu_physical": 4,
+ "cpu_freq_mhz": {
+  "current": 2400.0,
+  "min": 1500.0,
+  "max": 2400.0
+ },
+ "on_battery": null,
+ "battery_percent": null,
+ "power_plan": null,
+ "pi_throttled": "throttled=0x0",
+ "threads": {
+  "requested_threads": 1,
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "VECLIB_MAXIMUM_THREADS": "1",
+   "BLIS_NUM_THREADS": "1"
+  },
+  "cuda_visible_devices": "",
+  "cv2_threads": 1,
+  "blas_pools": "threadpoolctl not installed (optional)",
+  "affinity": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "frames": "8 images from data/Color250_rgb",
+ "threads_plan": 1,
+ "idle_s": 15.0,
+ "cooldown_s": 20.0,
+ "duration_s": 60.0,
+ "weights": "models/final_np.npz"
+}

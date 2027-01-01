@@ -1,0 +1,73 @@
+{
+ "timestamp": "2026-12-28 05:28:06",
+ "host": "laptop",
+ "os": "Windows-11-10.0.26300-SP0",
+ "machine": "AMD64",
+ "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+ "python": "3.14.5",
+ "numpy": "2.4.4",
+ "argv": "bench_pipeline.py --images data\\Color250_rgb --model models\\final_np.npz --model-lite models\\lite_np.npz --threads 0 --methods bt709,cv2decolor,lu_rt,lu_rt_brief,lu_rt_brief_fast,ours,ours_fast,ours_lite,ours_lite_fast",
+ "cv2": "5.0.0",
+ "torch": null,
+ "PIL": "12.2.0",
+ "cpu_logical": 8,
+ "cpu_physical": 8,
+ "cpu_freq_mhz": {
+  "current": 2000.0,
+  "min": 0.0,
+  "max": 2000.0
+ },
+ "on_battery": false,
+ "battery_percent": 100,
+ "power_plan": "Power Scheme GUID: 60f6e15b-b64d-4cd9-a0fe-1ed552d9c4f5  (ASUS Recommended)",
+ "pi_throttled": null,
+ "threads": {
+  "requested_threads": 0,
+  "env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null,
+   "NUMEXPR_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null,
+   "BLIS_NUM_THREADS": null
+  },
+  "cuda_visible_devices": "",
+  "cv2_threads": 8,
+  "blas_pools": "threadpoolctl not installed (optional)",
+  "affinity": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "label": "laptop",
+ "device": {
+  "kind": "laptop",
+  "model": "AMD Ryzen 7 4700U with Radeon Graphics",
+  "os": "Windows-11-10.0.26300-SP0",
+  "arch": "AMD64",
+  "physical_cores": 8,
+  "logical_cores": 8,
+  "ram_gb": 7.4,
+  "has_battery": true,
+  "on_battery": false
+ },
+ "sizes": [
+  160,
+  224,
+  256
+ ],
+ "n": 200,
+ "warmup": 20,
+ "affinity": null,
+ "images": "data\\Color250_rgb",
+ "ours_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B+CHROMA (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, reference path",
+ "ours_fast_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B+CHROMA (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, fast path",
+ "ours_lite_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, reference path",
+ "ours_lite_fast_config": "Lu's energy (brief) over 96 prototypes, cues R+G+B (MSR not computed (no prototype uses it)), no thumbnail, float64, smoothing=none, fast path"
+}

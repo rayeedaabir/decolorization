@@ -1,0 +1,10 @@
+images,n_images,frozen_files,comparisons,different_picks,max_grey_difference,8bit_pixels_that_differ,minutes
+"Development images, 256 x 256",1670,10,16700,0,4.65183e-14,0,0.920592
+"Development images, native resolution",1670,10,16700,0,1.53988e-13,0,7.01785
+"Color250 (test), native resolution",250,10,2500,0,5.28466e-14,0,0.166013
+"Color250 (test), 256 x 256",250,10,2500,0,3.36398e-14,0,0.118998
+"Cadik (test), native resolution",25,10,250,0,3.79141e-14,0,0.0226481
+"Cadik (test), 256 x 256",25,10,250,0,2.70894e-14,0,0.0198259
+"Kodak-24 (test), native resolution",24,10,240,0,5.05151e-15,0,0.0439266
+"Kodak-24 (test), 256 x 256",24,10,240,0,4.25215e-14,0,0.0202602
+"demo_clip_640.mp4, 256 px wide",924,10,9240,0,4.32987e-15,0,0.970215

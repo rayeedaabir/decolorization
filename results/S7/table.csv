@@ -1,0 +1,8 @@
+stage,MACs,peak_memory_MB,output_buffer_MB,t_med_ms,t_p95_ms,note,share_of_total_pct
+Colour conversion (sRGB -> a*b*),1114112,6.48913,,3.8044,4.21758,"LUT gamma, 3x3 matrix, cube root, a*/b*",36.6894
+Chroma axis (covariance + eigenvector + projection),1572864,6.48913,0.524288,4.23635,4.6768,includes the conversion,40.8551
+Normalisation (full chroma cue),1769472,6.48913,0.524288,4.3344,4.64634,full chroma cue incl. min-max,41.8007
+Selection (Lu's energy over every prototype),4857856,6.72334,0.000768,4.4031,4.5757,4096 pixel pairs x 96 prototypes,42.4633
+Cue bank (every cue the codebook uses),,8.06247,2.09715,5.2457,5.62715,R+G+B+CHROMA,50.5892
+Fusion,262144,2.6226,0.524288,0.33895,0.451645,weighted sum + clip,3.26882
+Total (whole frame),,8.82069,0.524288,10.3692,11.0585,cue bank + selection + fusion,100
