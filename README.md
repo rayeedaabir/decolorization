@@ -49,19 +49,19 @@ https://github.com/user-attachments/assets/0ba8ceb0-4ff4-4ed6-8227-8168dab5e189
 
 **PC**
 
-[PC](VIDEO_LINK_ESM_6)
+https://github.com/user-attachments/assets/17628013-d3c6-40b9-82b0-9efb41505836
 
 **Laptop**
 
-[Laptop](VIDEO_LINK_ESM_7)
+https://github.com/user-attachments/assets/7b9cf2ce-885f-410a-87e0-f9cfa1d730cd
 
 **Raspberry Pi 5**
 
-[Raspberry Pi 5](VIDEO_LINK_ESM_8)
+https://github.com/user-attachments/assets/0d67e599-edb0-4368-b715-30a80fb800f7
 
 **Raspberry Pi 5 and its screen, filmed with a phone**
 
-[Raspberry Pi 5, filmed with a phone](VIDEO_LINK_ESM_9)
+https://github.com/user-attachments/assets/c5154166-55e3-47c7-982c-b94b6f3ac519
 
 The same videos in better quality, and the time of every frame of the screen recordings, are in [Zenodo](https://doi.org/10.5281/zenodo.22758732).
 
