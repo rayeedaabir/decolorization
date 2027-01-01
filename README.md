@@ -70,6 +70,8 @@ https://github.com/user-attachments/assets/c5154166-55e3-47c7-982c-b94b6f3ac519
 
 The same videos in better quality, and the time of every frame of the screen recordings, are in [Zenodo](https://doi.org/10.5281/zenodo.22758732).
 
+[Contents](#contents)
+
 ## Results
 
 Mean contrast score E on three test sets that were not used in development (higher is better), and time per frame for 256×256 pixels
