@@ -33,15 +33,15 @@ https://github.com/user-attachments/assets/50f741a3-e762-4d38-b416-ffa834d5a3eb
 
 **Laptop (Ryzen 7 4700U)**
 
-[Laptop with cv2.decolor](VIDEO_LINK_ESM_3)
+https://github.com/user-attachments/assets/f0244b63-61d2-448b-8d6c-33cc8a030044
 
 **Raspberry Pi 5**
 
-[Raspberry Pi 5 with cv2.decolor](VIDEO_LINK_ESM_4)
+https://github.com/user-attachments/assets/3df521f8-a83f-41fa-9fd7-1982dc8dbb4d
 
 **Raspberry Pi 5 and its screen, filmed with a phone**
 
-[Raspberry Pi 5 with cv2.decolor, filmed with a phone](VIDEO_LINK_ESM_5)
+https://github.com/user-attachments/assets/0ba8ceb0-4ff4-4ed6-8227-8168dab5e189
 
 ### Videos without cv2.decolor
 
