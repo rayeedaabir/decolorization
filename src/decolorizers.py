@@ -1,8 +1,14 @@
 """Decolorizers: RGB -> grayscale, behind one tiny interface.
 
-This module holds only the FIXED, PUBLISHED standards used as baselines. The learned
-methods live in fusion_vit.py (Stage 1) and stage2.py (Stage 2) and are selected in the
-runners with the 'vit:' / 'vit2:' prefixes.
+This module holds the FIXED, PUBLISHED standards used as baselines, and resolves the
+learned method through get_any():
+
+    'ours:MODEL.npz'                  -> the deployed pipeline, numpy selector (pipeline.py)
+    'ours:CKPT.pt,CODEBOOK.npz'       -> the deployed pipeline, PyTorch selector
+    'vit:CKPT.pt[:CODEBOOK.npz]'      -> a learned selector without the shared pipeline (fusion_vit.py)
+
+'ours:' uses a comma between checkpoint and codebook, so Windows paths with a drive
+letter ("D:\\...") are not split apart.
 
     Input : rgb  HxWx3, float [0,1] or uint8
     Output: gray HxW,   float [0,1]
@@ -64,16 +70,27 @@ class Average(Decolorizer):
 def get_any(name, **kwargs):
     """Resolve ANY method name used across the scripts:
 
-        'bt601' / 'bt709' / 'average'   -> fixed published standards
-        'vit:CKPT.pt'                   -> Stage 1 (codebook selection)
-        'vit2:CKPT.pt'                  -> Stage 2 (per-pixel fusion)
+        'bt601' / 'bt709' / 'average' / 'bt709stretch' / 'cv2decolor'
+                                        -> fixed published standards / controls
+        'lu_rt' / 'lu_rt_brief'          -> Lu et al.'s real-time method (lu_rt.py)
+        'lu_rt_brief_fast'               -> the brief form through fastpath.py (timing only)
+        'gpep_copd' / 'dcn_a|b|c'        -> official code of other authors (external_methods.py)
+        'ours:MODEL.npz'                -> deployed pipeline, numpy selector
+        'ours:CKPT.pt,CODEBOOK.npz'     -> deployed pipeline, PyTorch selector
+        'vit:CKPT.pt'                   -> learned selector without the shared pipeline
 
     Stage 1 also needs its codebook; pass 'vit:CKPT.pt:codebook.npz' to point at a
     non-default codebook file.
     """
-    if name.startswith("vit2:"):
-        from stage2 import load_decolorizer as _l2
-        return _l2(name.split(":", 1)[1])
+    if name.startswith("ours:"):
+        from pipeline import Decolorizer as _Pipe
+        return _Pipe.load(name.split(":", 1)[1], **kwargs)
+    if name == "lu_rt_brief_fast":                           # Lu RT through fastpath.py, for fair timing
+        from fastpath import LuRTFast
+        return LuRTFast()
+    if name in ("gpep_copd", "dcn_a", "dcn_b", "dcn_c"):     # other authors' code
+        import external_methods
+        return external_methods.get(name, **kwargs)
     if name.startswith("vit:"):
         from fusion_vit import load_decolorizer as _l1
         rest = name.split(":", 1)[1]
@@ -86,14 +103,13 @@ def get_any(name, **kwargs):
 
 @register("cv2decolor")
 class CV2Decolor(Decolorizer):
-    """OpenCV's cv2.decolor -- the real-time contrast-preserving decolorization of
-    Lu et al. (SIGGRAPH Asia 2012 Technical Briefs).
+    """OpenCV's cv2.decolor: Lu, Xu & Jia's contrast-preserving decolorization (ICCP 2012,
+    reference; OpenCV's documentation cites it as [CL12], and the authors' project page
+    says the code is in OpenCV since 3.0). It is the polynomial, optimisation-based method,
+    NOT their real-time variant -- that one is 'lu_rt' below.
 
-    Added for the ICASSP revision so the cost axis has a *measured* published
-    reference point on identical hardware, rather than runtimes quoted from papers
-    that used different machines. Note this is the authors' fast variant; the
-    quality figures in Table I still come from the released outputs bundled with
-    Color250 (suffix _2), not from this implementation.
+    Run so the cost axis has a measured published reference point on identical hardware.
+    Color250 also ships the authors' own Lu 2012 outputs (suffix _2), reported separately.
     """
     def __call__(self, rgb):
         import cv2
@@ -117,3 +133,28 @@ class BT709Stretched(Decolorizer):
         g = _to_float(rgb) @ np.array([0.2126, 0.7152, 0.0722])
         lo, hi = float(g.min()), float(g.max())
         return np.clip((g - lo) / (hi - lo), 0, 1) if hi > lo else np.zeros_like(g)
+
+
+@register("lu_rt")
+class LuRealTime(Decolorizer):
+    """Lu, Xu & Jia's real-time contrast-preserving decolorization (SIGGRAPH Asia 2012
+    Technical Briefs), as the circulating code implements it (lu_rt.py, variant 'code')."""
+    def __init__(self):
+        import lu_rt
+        self._f = lu_rt.LuRT("code")
+
+    def __call__(self, rgb):
+        return self._f(rgb)
+
+
+@register("lu_rt_brief")
+class LuRealTimeBrief(Decolorizer):
+    """The same method as the Technical Brief's text describes it (lu_rt.py, variant 'brief'):
+    64 x 64 image, 64^2 random pairs, CIELab colour difference, sigma from the code."""
+    def __init__(self):
+        import lu_rt
+        self._f = lu_rt.LuRT("brief")
+
+    def __call__(self, rgb):
+        return self._f(rgb)
+
