@@ -1,26 +1,8 @@
-"""Oxford Flowers-102 as an ImageFolder -- a downstream task where colour actually matters.
+"""Oxford Flowers-102 as a folder per class, for the recognition test (downstream.py).
 
-Why add a third downstream dataset
-----------------------------------
-UC Merced and AID are aerial, chromatically muted and near saturation, so BT.709 and
-an adaptive projection are indistinguishable on them; the paper says so honestly, but
-it leaves the downstream claim looking empty. Flowers-102 is the opposite case: the
-discriminative cues are frequently red/green and yellow/green boundaries at similar
-lightness -- the canonical iso-luminant confusion, and precisely the failure mode this
-method targets. It is therefore the dataset on which a downstream difference is
-*predicted* to appear rather than hoped for.
+    python src/prep_flowers.py --out data/Flowers102
 
-Reporting rule (unchanged from UCM/AID): a single run is noise. Use seed_sweep.py and
-report mean +- std. If the difference lands inside seed variance, that is the result --
-say so and keep the framing as "accuracy preserved".
-
-    python prep_flowers.py --out data/Flowers102
-    # then the ordinary path:
-    python export_gray.py --data-dir data/Flowers102 --decolorizer bt709 --out data/Flowers_bt709
-    python export_gray.py --data-dir data/Flowers102 --decolorizer vit:fusion_vit.pt --out data/Flowers_vit
-    python seed_sweep.py --data-dirs data/Flowers_bt709 data/Flowers_vit --seeds 0 1 2 --out seeds_flowers.csv
-
-Needs torchvision (already required for the classifier). ~350 MB download, once.
+Needs torchvision; about 350 MB download, once.
 """
 import argparse, os, shutil
 from collections import defaultdict
@@ -57,7 +39,6 @@ def main():
                 shutil.copy2(str(src), dst)
             n += 1
     print(f"wrote {n} images across {len(by_class)} classes -> {a.out}")
-    print("layout is ImageFolder, so export_gray.py / run_classification.py work unchanged.")
 
 
 if __name__ == "__main__":

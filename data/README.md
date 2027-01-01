@@ -1,48 +1,60 @@
-# Datasets (not included)
+# Image sets (not included)
 
-The evaluation datasets are third-party and are **not redistributed** here. Download each
-from its original source, follow its licence, and arrange it as below. All commands in the
-top-level README are run from the repository root and expect exactly this layout (the
-codebooks store their training-image paths relative to the repository root, e.g.
-`data\UCM\images\tenniscourt\tenniscourt98.tif`).
-
-## Expected layout
+The image sets belong to their authors. Download them from the pages below, follow their terms, and arrange them like this:
 
 ```
 data/
-├── Cadik/                 raw Čadík download (25 subfolders)         → prep_datasets.py
-├── Cadik_rgb/             25 original colour images      (Tables II, IX; Fig. 1)
-├── Color250/images/       raw Color250 download, including the released outputs of the
-│                          six published methods (<idx>_1 … <idx>_6)  (Table I)
-├── Color250_rgb/          250 original colour images     (Tables I, II, IX; Figs. 2, 8)
-├── UCM/images/<class>/    UC Merced, 21 classes × 100 images (.tif)  (Tables II, III)
-├── AID/data/<class>/      AID, 30 classes, 10,000 images (.jpg)       (Tables II, III)
-└── Flowers102/<class>/    Oxford Flowers-102 as an ImageFolder        (Table III)
+├── Color250/images/             as downloaded: 250 colour images and the results of six methods (<number>_1 … <number>_6)
+├── Color250_rgb/                made by prep_datasets.py: the 250 colour images
+├── Cadik/                       as downloaded: one folder per image, with the results of seven methods
+├── Cadik_rgb/                   made by prep_datasets.py: the 25 colour images
+├── Cadik_study/                 the two zip files with the answers of the observers ("Experimental data", "Experimental results")
+├── Kodak/                       kodim01.png … kodim24.png
+├── DIV2K/DIV2K_train_HR/        0001.png … 0800.png
+├── UCM/Images/<class>/          UC Merced, 21 classes
+├── AID/data/<class>/            AID, 30 classes
+├── Flowers102/<class>/          made by prep_flowers.py (downloads the set)
+└── clips/                       your own videos for the tests on video
 ```
-
-Create the clean folders from the raw downloads with:
 
 ```bash
-python src/prep_datasets.py --cadik data/Cadik --color250 data/Color250/images   # → data/Cadik_rgb, data/Color250_rgb
-python src/prep_flowers.py --out data/Flowers102                                  # torchvision download, ~350 MB
+python src/prep_datasets.py --cadik data/Cadik --color250 data/Color250/images
+python src/prep_flowers.py --out data/Flowers102
 ```
 
-The downstream study (Table III) trains on exported grayscale copies, written by
-`src/export_gray.py` into `data/UCM_bt709`, `data/UCM_vit4`, `data/AID_bt709`, `data/AID_vit4`,
-`data/Flowers_bt709_full`, `data/Flowers_cv2_full` and `data/Flowers_vit4` (commands in the
-top-level README).
+| Set | Used for | Source |
+|---|---|---|
+| Color250 | test | Lu, Xu & Jia 2014, [doi:10.1007/s11263-014-0732-6](https://doi.org/10.1007/s11263-014-0732-6), [project page](https://www.cse.cuhk.edu.hk/~leojia/projects/decolorization/index.htm) |
+| Čadík | test, agreement with observers | Čadík 2008, [doi:10.1111/j.1467-8659.2008.01319.x](https://doi.org/10.1111/j.1467-8659.2008.01319.x), [project page](https://cadik.posvete.cz/color_to_gray_evaluation/) |
+| Kodak | test | [r0k.us/graphics/kodak](https://r0k.us/graphics/kodak/) |
+| DIV2K, training images | development | Agustsson & Timofte 2017, [doi:10.1109/CVPRW.2017.150](https://doi.org/10.1109/CVPRW.2017.150), [project page](https://data.vision.ee.ethz.ch/cvl/DIV2K/) |
+| UC Merced | development, recognition | Yang & Newsam 2010, [doi:10.1145/1869790.1869829](https://doi.org/10.1145/1869790.1869829) |
+| AID | development, recognition | Xia et al. 2017, [doi:10.1109/TGRS.2017.2685945](https://doi.org/10.1109/TGRS.2017.2685945) |
+| Flowers-102 | recognition | Nilsback & Zisserman 2008, [doi:10.1109/ICVGIP.2008.47](https://doi.org/10.1109/ICVGIP.2008.47) |
 
-## Selector training pool (1,145 images)
+## What needs which set
 
-The oracle targets in `results/t_rgbchroma_*.csv` and the codebook were computed on all 25
-Čadík images, all 250 Color250 images, a class-balanced sample of UC Merced (20 per class,
-420 images) and of AID (15 per class, 450 images). Flowers-102 is not used for selector
-training.
+| To run | You need |
+|---|---|
+| The method, the live demo, the self-tests, the tables | nothing |
+| `evaluate_test.py`, `bench_pipeline.py`, `device_check.py` | Color250, Čadík, Kodak |
+| `ablate.py`, `freeze.py` and the other design studies | DIV2K, UC Merced, AID |
+| `downstream.py`, `downstream_posthoc.py` | UC Merced, AID, Flowers-102 |
+| `e4_human.py` | Čadík and the two zip files of his study |
 
-## Sources
+## Code of other authors (not included)
 
-- **Čadík:** M. Čadík, “Perceptual evaluation of color-to-grayscale image conversions,” *Comput. Graph. Forum*, vol. 27, no. 7, pp. 1745–1754, 2008. https://doi.org/10.1111/j.1467-8659.2008.01319.x
-- **Color250:** C. Lu, L. Xu, and J. Jia, “Contrast preserving decolorization with perception-based quality metrics,” *Int. J. Comput. Vis.*, vol. 110, no. 2, pp. 222–239, 2014. https://doi.org/10.1007/s11263-014-0732-6
-- **UC Merced (UCM):** Y. Yang and S. Newsam, “Bag-of-visual-words and spatial extensions for land-use classification,” in *Proc. 18th ACM SIGSPATIAL Int. Conf. Adv. Geogr. Inf. Syst.*, 2010, pp. 270–279. https://doi.org/10.1145/1869790.1869829
-- **Aerial Image Dataset (AID):** G.-S. Xia *et al.*, “AID: A benchmark data set for performance evaluation of aerial scene classification,” *IEEE Trans. Geosci. Remote Sens.*, vol. 55, no. 7, pp. 3965–3981, 2017. https://doi.org/10.1109/TGRS.2017.2685945
-- **Oxford Flowers-102:** M.-E. Nilsback and A. Zisserman, “Automated flower classification over a large number of classes,” in *Proc. 6th Indian Conf. Comput. Vis., Graph. Image Process. (ICVGIP)*, 2008, pp. 722–729.
+`external_methods.py` runs two published methods with their own code. Put the downloads in a folder `external/` in the repository; the folder names do not matter.
+
+- GPEP/COPD: [doi:10.5281/zenodo.20184382](https://doi.org/10.5281/zenodo.20184382)
+- DeColorful-Net: [github.com/seunghyuns98/Decolorization](https://github.com/seunghyuns98/Decolorization), with the two weight files from its page
+
+## Splits
+
+`splits/` holds file names only: `dev_pool.txt` (the 1,670 development images), `exclude_test_benchmarks.txt` (pixel hashes of the test images, which no script may train on), and
+`downstream_<set>_s<seed>.json` (training, validation and test images of the recognition test). `build_splits.py` makes them.
+
+## Videos
+
+The video tests (`video_runtime.py`) used three clips. `make_scene_clip.py` makes `scene_clip_640.mp4` again from DIV2K images. The other two are recordings
+of one of the authors. They are not published, because one of them shows flashing light. Any video works instead.

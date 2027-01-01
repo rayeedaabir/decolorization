@@ -3,9 +3,9 @@
 Cadik and Color250 both ship with prior methods' grayscale results mixed in with
 the originals. Our metrics only need the original colour image (we apply our own
 decolorizers to it), so this script copies just the originals into clean, flat
-folders that run_quality.py can read directly.
+folders that the other scripts read.
 
-    python prep_datasets.py --cadik data/Cadik --color250 data/Color250/images
+    python src/prep_datasets.py --cadik data/Cadik --color250 data/Color250/images
 
 Produces:
     data/Cadik_rgb/*.png      (expected 25 originals)
