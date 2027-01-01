@@ -1,0 +1,207 @@
+{
+ "frozen_on": "2026-12-14 06:16",
+ "method": "energy",
+ "selection": {
+  "rule": "lu_brief",
+  "cap": null,
+  "network": null
+ },
+ "arm": {
+  "study": "A3",
+  "name": "K = 96",
+  "development_result": {
+   "E": "0.902397",
+   "E_sd": "0.00253707",
+   "CCPR": "0.861056",
+   "CCFR": "0.964043",
+   "CCPR_iso": "0.164361",
+   "OOR": "4.09712",
+   "E_bt709": "0.839754",
+   "gain_vs_bt709_pct": "7.45964"
+  }
+ },
+ "config": {
+  "cues": "R,G,B,CHROMA",
+  "targets": null,
+  "constraint": "affine",
+  "screen": "q5_2500",
+  "cb_method": "kmeans",
+  "K": 96,
+  "bt709": true,
+  "drop_nearest": false,
+  "selector": "vit",
+  "thumb": 128,
+  "patch": 16,
+  "dim": 64,
+  "depth": 3,
+  "heads": 4,
+  "formulation": "select",
+  "target": "soft",
+  "temp": 0.02,
+  "loss": "kl",
+  "lr": 0.0003,
+  "epochs": 60,
+  "bs": 16,
+  "aug": "none",
+  "infer": "argmax",
+  "precision": "float64",
+  "virtual": "lu_brief"
+ },
+ "seeds": {
+  "0": {
+   "npz": "models/final_s0_np.npz",
+   "npz_sha": "9ca29e074b74",
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k96_s0_c5171d13cf.npz",
+   "K": 96,
+   "params": 0,
+   "out_of_range_weights": 92
+  },
+  "1": {
+   "npz": "models/final_s1_np.npz",
+   "npz_sha": "f9f09d4995db",
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k96_s1_2641331aca.npz",
+   "K": 96,
+   "params": 0,
+   "out_of_range_weights": 93
+  },
+  "2": {
+   "npz": "models/final_s2_np.npz",
+   "npz_sha": "5d915367942a",
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k96_s2_5b0568071e.npz",
+   "K": 96,
+   "params": 0,
+   "out_of_range_weights": 93
+  },
+  "3": {
+   "npz": "models/final_s3_np.npz",
+   "npz_sha": "1004df4ae7b9",
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k96_s3_193ddefb7b.npz",
+   "K": 96,
+   "params": 0,
+   "out_of_range_weights": 93
+  },
+  "4": {
+   "npz": "models/final_s4_np.npz",
+   "npz_sha": "3001a8e31f59",
+   "codebook": "artifacts/codebooks/cb_rgbc_kmeans_k96_s4_31e98926b1.npz",
+   "K": 96,
+   "params": 0,
+   "out_of_range_weights": 93
+  }
+ },
+ "targets": "artifacts/targets/t_rgbc_affine_dev.csv",
+ "targets_sha": "f683a638425e",
+ "deployed": "models/final_np.npz (= seed 0)",
+ "deployed_file": "models/final_np.npz",
+ "deployed_sha": "9ca29e074b74",
+ "dev_pool_key": "cfb98594ff",
+ "dev_pool_images": 1670,
+ "test_images_used": 0,
+ "unused_settings": [
+  "selector",
+  "thumb",
+  "patch",
+  "dim",
+  "depth",
+  "heads",
+  "formulation",
+  "target",
+  "temp",
+  "loss",
+  "lr",
+  "epochs",
+  "bs",
+  "aug",
+  "infer"
+ ],
+ "lite": {
+  "what": "the frozen method without the chroma cue (RGB only); every other setting identical",
+  "config": {
+   "cues": "R,G,B",
+   "targets": null,
+   "constraint": "affine",
+   "screen": "q5_2500",
+   "cb_method": "kmeans",
+   "K": 96,
+   "bt709": true,
+   "drop_nearest": false,
+   "selector": "vit",
+   "thumb": 128,
+   "patch": 16,
+   "dim": 64,
+   "depth": 3,
+   "heads": 4,
+   "formulation": "select",
+   "target": "soft",
+   "temp": 0.02,
+   "loss": "kl",
+   "lr": 0.0003,
+   "epochs": 60,
+   "bs": 16,
+   "aug": "none",
+   "infer": "argmax",
+   "precision": "float64",
+   "virtual": "lu_brief"
+  },
+  "development_result": {
+   "arm": "RGB only (A2's twin)",
+   "K": 64,
+   "exact": false,
+   "E": "0.898614",
+   "E_sd": "0.00228117",
+   "CCPR": "0.84893",
+   "CCFR": "0.970824",
+   "CCPR_iso": "0.177597",
+   "OOR": "2.2285",
+   "E_bt709": "0.839754",
+   "gain_vs_bt709_pct": "7.00913"
+  },
+  "seeds": {
+   "0": {
+    "npz": "models/lite_s0_np.npz",
+    "npz_sha": "6d26ba4a6132",
+    "codebook": "artifacts/codebooks/cb_rgb_kmeans_k96_s0_290a16560d.npz",
+    "K": 96,
+    "params": 0,
+    "out_of_range_weights": 84
+   },
+   "1": {
+    "npz": "models/lite_s1_np.npz",
+    "npz_sha": "425aad585235",
+    "codebook": "artifacts/codebooks/cb_rgb_kmeans_k96_s1_3a475bd847.npz",
+    "K": 96,
+    "params": 0,
+    "out_of_range_weights": 85
+   },
+   "2": {
+    "npz": "models/lite_s2_np.npz",
+    "npz_sha": "5e01b0742350",
+    "codebook": "artifacts/codebooks/cb_rgb_kmeans_k96_s2_dfa03adab4.npz",
+    "K": 96,
+    "params": 0,
+    "out_of_range_weights": 87
+   },
+   "3": {
+    "npz": "models/lite_s3_np.npz",
+    "npz_sha": "15af7f626071",
+    "codebook": "artifacts/codebooks/cb_rgb_kmeans_k96_s3_0ae154c4d4.npz",
+    "K": 96,
+    "params": 0,
+    "out_of_range_weights": 86
+   },
+   "4": {
+    "npz": "models/lite_s4_np.npz",
+    "npz_sha": "2f1c8cf17196",
+    "codebook": "artifacts/codebooks/cb_rgb_kmeans_k96_s4_4d5ba06b71.npz",
+    "K": 96,
+    "params": 0,
+    "out_of_range_weights": 84
+   }
+  },
+  "targets": "artifacts/targets/t_rgb_affine_dev.csv",
+  "targets_sha": "4b0e17b7f7b4",
+  "deployed": "models/lite_np.npz (= seed 0)",
+  "deployed_file": "models/lite_np.npz",
+  "deployed_sha": "6d26ba4a6132"
+ }
+}
