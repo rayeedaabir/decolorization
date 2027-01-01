@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 
-Code, results and live demonstration of the article by [Rayeed A. Ahsan](#https://rayeedaabir.github.io/) and [Rashedur M. Rahman](#https://ece.northsouth.edu/people/rashedur-rahman/)
+Code, results and live demonstration of the article by [Rayeed A. Ahsan](https://rayeedaabir.github.io/) and [Rashedur M. Rahman](https://ece.northsouth.edu/people/rashedur-rahman/)
 (North South University, Dhaka, Bangladesh).
 
 A fixed formula such as BT.709 gives two colours of equal brightness the same grey, however different they look.
