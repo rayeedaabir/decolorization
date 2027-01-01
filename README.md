@@ -1,4 +1,4 @@
-# Per-Image Cue Weighting for Real-Time Decolorization on Edge Devices
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2e4ad1e9-6cc5-4abc-bf25-65d8c33b9ea7" /># Per-Image Cue Weighting for Real-Time Decolorization on Edge Devices
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22758732.svg)](https://doi.org/10.5281/zenodo.22758732)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -104,6 +104,8 @@ the lead of the proposed method.*
 
 All figures of the article and its supplement are in [`figures/`](figures).
 
+[Contents](#contents)
+
 ## Quick start
 
 ```bash
@@ -138,6 +140,8 @@ python src/live_demo.py --cam usb:0
 python src/live_demo.py --cam usb:0 --rival cv2decolor --record
 ```
 
+[Contents](#contents)
+
 ## Which file does what
 
 | Folder | Content | Directions |
@@ -151,6 +155,8 @@ python src/live_demo.py --cam usb:0 --rival cv2decolor --record
 | [`results/`](results) | Result files behind every table and figure | [results/README.md](results/README.md) |
 | [`figures/`](figures) | All figures (reduced size) | [figures/README.md](figures/README.md) |
 | [`assets/`](assets) | Pictures of this page, camera frames of Fig. 8 and Fig. S13 | |
+
+[Contents](#contents)
 
 ## Repeat the experiments
 
@@ -176,6 +182,8 @@ The experiments used Python 3.14.5 on Windows 11. For a graphics card, install t
 
 The times are for a Ryzen 5 7600X with an RTX 4060. The graphics card is needed only for the learned selectors of the ablation studies and for the recognition
 test. Seeds are fixed. Times per frame depend on the machine.
+
+[Contents](#contents)
 
 ## Zenodo
 
