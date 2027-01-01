@@ -202,3 +202,5 @@ The code is under the [MIT License](LICENSE). Our figures, photos and videos are
 sets and the images from them that the figures show belong to their authors. The energy and the
 real-time method in `src/lu_rt.py` are our reimplementation of Lu, Xu and Jia, "Real-time contrast preserving decolorization", SIGGRAPH Asia 2012 Technical Briefs,
 [doi:10.1145/2407746.2407780](https://doi.org/10.1145/2407746.2407780). The code of GPEP/COPD and DeColorful-Net is not included.
+
+[top](#per-image-cue-weighting-for-real-time-decolorization-on-edge-devices)
