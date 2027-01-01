@@ -15,9 +15,14 @@ network and no graphics card**, and runs in real time on a Raspberry Pi 5.
 ![Input, BT.709, the real-time method of Lu et al., and the proposed method](figures/Fig1_teaser.jpg)
 *(a) Input. (b) BT.709: the red tulips almost vanish. (c) Real-time method of Lu et al. (d) Proposed method. E is the contrast score; higher is better.*
 
-**Contents:** [Live demonstration](#live-demonstration) · [Results](#results) · [Quick start](#quick-start) ·
-[Which file does what](#which-file-does-what) · [Repeat the experiments](#repeat-the-experiments) · [Zenodo](#zenodo) ·
-[Citation](#citation)
+### **Contents:** 
+* [Live demonstration](#live-demonstration)
+* [Results](#results)
+* [Quick start](#quick-start)
+* [Which file does what](#which-file-does-what)
+* [Repeat the experiments](#repeat-the-experiments)
+* [Zenodo](#zenodo)
+* [Citation](#citation)
 
 ## Live demonstration
 
