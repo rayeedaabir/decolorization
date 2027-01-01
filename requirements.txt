@@ -1,0 +1,12 @@
+# Versions of the experiments (Windows 11, Python 3.14.5). The full list is in requirements-freeze.txt.
+# The method itself needs numpy and opencv-python only.
+numpy==2.4.4
+opencv-python==5.0.0.93
+pillow==12.2.0
+psutil==7.2.2            # device detection
+scipy==1.18.0            # statistics
+matplotlib==3.11.0       # figures
+scikit-learn==1.10.0     # one selector of study D14 (gradient-boosted trees)
+torch==2.13.0            # learned selectors and recognition; the experiments used the CUDA 12.6 build
+torchvision==0.28.0
+pyiqa==0.1.16            # NIQE and BRISQUE (--nr)

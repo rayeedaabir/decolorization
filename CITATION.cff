@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Per-Image Cue Weighting for Real-Time Decolorization on Edge Devices: code, lists of weightings and results"
+abstract: >-
+  Code, frozen lists of weightings and result files of a decolorization method that chooses one of
+  96 affine weightings of the red, green and blue channels and one chroma cue for each image. The
+  choice uses the energy of Lu et al. on 4,096 pixel pairs and needs no neural network. Includes the
+  experiments, the live demonstration for a PC, a laptop and a Raspberry Pi 5, and the scripts of
+  every table and figure.
+version: 3.0.0
+date-released: 2027-01-03
+license: MIT
+repository-code: "https://github.com/rayeedaabir/decolorization"
+doi: 10.5281/zenodo.22758732
+keywords:
+  - decolorization
+  - color-to-grayscale
+  - contrast preservation
+  - real-time image processing
+  - edge computing
+  - Raspberry Pi
+authors:
+  - family-names: Ahsan
+    given-names: Rayeed Aabir
+    affiliation: North South University
+  - family-names: Rahman
+    given-names: Rashedur Mohammad
+    affiliation: North South University

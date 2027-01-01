@@ -1,0 +1,23 @@
+{
+  "title": "Per-Image Cue Weighting for Real-Time Decolorization on Edge Devices: code, lists of weightings and results",
+  "description": "<p>Code, frozen lists of weightings, results and videos of the article <em>Per-Image Cue Weighting for Real-Time Decolorization on Edge Devices</em> (R. A. Ahsan and R. M. Rahman, North South University).</p><p>The method chooses one of 96 affine weightings of the red, green and blue channels and one chroma cue for each image. The weights may be negative. The choice uses the energy of Lu et al. on 4,096 pixel pairs, so no neural network is needed.</p><p><strong>Files</strong></p><ul><li><code>decolorization-3.0.0.zip</code>: the GitHub release (code, lists of weightings, splits, result tables, scripts of every table and figure).</li><li><code>results-complete-3.0.0.zip</code>: all results, including the values of every single run. Unpack it over the repository.</li><li><code>codebooks-3.0.0.zip</code>: the lists of weightings of the ablation studies with their score tables.</li><li><code>figures-3.0.0.zip</code>: all figures at full resolution.</li><li><code>pictures-kodak-3.0.0.zip</code>: the 24 Kodak images converted by every method that we ran.</li><li><code>logs-3.0.0.zip</code>: the log of every step, and the time of every frame of the screen recordings.</li><li><code>ESM_2.mp4</code> to <code>ESM_9.mp4</code>: videos of the live demonstration, without sound.</li></ul><p><strong>Videos</strong></p><ul><li>With <code>cv2.decolor</code> of OpenCV beside the proposed method: PC (<code>ESM_2</code>), laptop (<code>ESM_3</code>), Raspberry Pi 5 (<code>ESM_4</code>), and the Raspberry Pi 5 and its screen filmed with a phone (<code>ESM_5</code>).</li><li>Without <code>cv2.decolor</code>, which is faster: PC (<code>ESM_6</code>), laptop (<code>ESM_7</code>), Raspberry Pi 5 (<code>ESM_8</code>), and the Raspberry Pi 5 and its screen filmed with a phone (<code>ESM_9</code>).</li></ul><p>The code is under the MIT license. Our figures, photos and videos are under CC BY 4.0. The image sets and the images made from them belong to their authors.</p><p>Releases before version 3 hold a discarded experiment.</p>",
+  "upload_type": "software",
+  "version": "3.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    { "name": "Ahsan, Rayeed Aabir", "affiliation": "North South University" },
+    { "name": "Rahman, Rashedur Mohammad", "affiliation": "North South University" }
+  ],
+  "related_identifiers": [
+    { "identifier": "https://github.com/rayeedaabir/decolorization/tree/v3.0.0", "relation": "isSupplementTo", "resource_type": "software" }
+  ],
+  "keywords": [
+    "decolorization",
+    "color-to-grayscale",
+    "contrast preservation",
+    "real-time image processing",
+    "edge computing",
+    "Raspberry Pi"
+  ]
+}
